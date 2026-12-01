@@ -249,7 +249,7 @@ export function tourOf(m: DrawnMinds, o: Odds, names: Record<string, string> = {
     title: "Our Sun, today",
     words:
       "Eight planets, and one with life we know of: ours. Voyager 1, the farthest we have reached, is about one light-day out. " +
-      "We know thousands of worlds round other stars, 227 of them within 50 light-years. We have heard no one, seen no one’s works, and met no settlers.",
+      "We know thousands of worlds round other stars, 226 of them within 50 light-years. We have heard no one, seen no one’s works, and met no settlers.",
     focus: null,
     // Out to a light-day, so the whole of the planets' round sits small inside one day of light, with Voyager 1 at its
     // edge. 2026-11-10.

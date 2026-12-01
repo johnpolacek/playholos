@@ -1,6 +1,6 @@
 # Holos · Research
 
-Last updated: November 12, 2026.
+Last updated: December 1, 2026.
 
 Every source the game rests on, grouped by the question it answers. Each entry says what it found, why it matters to Holos, and where the design uses it. The rules are in [HOLOS_GAME_CONCEPT.md](HOLOS_GAME_CONCEPT.md). The atlas’s own data sources (ephemeris, star catalogs, galaxies) are in the [README’s scientific scope](README.md#scientific-scope) and the `data/*/README.md` files.
 
@@ -59,11 +59,23 @@ Every source the game rests on, grouped by the question it answers. Each entry s
   - Groombridge 34 A and B, Ross 248, 61 Cygni B and Ross 128. No periodic beacons above about 7 to 9 × 10⁹ W EIRP, for kHz-wide signals repeating every 1.1 to 300 s.
   - Matters: Groombridge 34 A and B were targets Price et al. 2020 never observed. Now they have been listened to.
   - Used: not yet. The research page’s star map (checked.json) and the haystack chart could add them.
+  - Rechecked 2026-12-01: still v1, submitted to ApJ, no journal.
+- **[Croft 2026, a wideband search of 210,191 nearby stars with VLASS](https://arxiv.org/abs/2611.31943)** · Preprint, November 24, 2026, submitted to AAS Journals. Abstract read 2026-12-01.
+  - Every Gaia DR3 main-sequence star within 100 pc, in VLA Sky Survey epochs from 2017 to 2026, 2 to 4 GHz, broad steady radio. 51 matches against 1.5 by chance, all known natural emitters but one, which sits near LSPM J1943+5337 and not on the star.
+  - A median limit of 4 × 10⁸ W/Hz a star. Fewer than 1.5 in 10,000 sunlike stars, and fewer than 5.5 in 10,000 red dwarfs, hold a steady transmitter above 10⁹ W/Hz.
+  - Matters: the first wide limit on broad hum at every neighbor. Our neighbors’ hum is far below it, so the quiet holds.
+  - Used: not yet. The haystack chart could add it.
+- **[Garrett 2026, the ionospheric cut-off as a technosignature](https://arxiv.org/abs/2611.26025)** · Preprint, November 19, 2026, accepted by MNRAS, no journal reference yet. Abstract read 2026-12-01.
+  - Leakage from a planet’s surface fades below its air’s plasma frequency, about 5 to 40 MHz for warm rocky worlds, up to about 100 MHz at most. The cut-off swings 40 to 50% over each orbit, which nature would find hard to copy.
+  - Matters: a test that tells a world’s hum from a star’s. Bears on how a Close Reading names a hum as made.
+  - Used: not yet.
+- **Still not posted, 2026-12-01:** Saide, Garrett and Heeralall-Issur’s radar paper. **Still preprints:** Garrett’s Slysh haloes, Curtis et al.’s Ĝ V, Hephaistos III and IV, Garrett 2610.21645, and Wow! II, each by its arXiv page as the agent read it. No new JWST or ALMA look at the other Hephaistos candidates.
 - **Narrowband candidates and nulls, 2026** · Mixed. Checked 2026-11-07.
   - FAST’s K2-155 candidate at 1148.4 MHz is published in AJ, August 27, 2026. Its team judges it probably Earth interference. Read through press ([EarthSky](https://earthsky.org/space/alien-radio-signal-k2-155-d-fast-seti/)).
   - K2-18 b with the VLA’s COSMIC and MeerKAT: nothing found. AJ, March 2026, [arXiv 2602.09553](https://arxiv.org/abs/2602.09553), search summary.
   - TRAPPIST-1 with FAST: nothing found, revised July 2026, search summary.
   - Matters: no confirmed signal as of November 2026. The about page’s “66 years without one confirmed signal” stands.
+  - Rechecked 2026-12-01: still no confirmed signal. The K2-155 paper is AJ 172, 180, per an arXiv listing seen by the agent, not opened. No follow-up found.
 - **Breakthrough Listen’s scale, 2026** · Preprints. Abstracts read 2026-11-07.
   - [Czech et al., arXiv 2607.23651](https://arxiv.org/abs/2607.23651): BLUSE at MeerKAT has run more than 1.2 million coherent-beam pointings since 2022. No limits in the abstract.
   - [MacMahon and Czech, arXiv 2610.07482](https://arxiv.org/abs/2610.07482), “The First Decade of Breakthrough Listen”: a review of the instruments. No new limits.
@@ -72,6 +84,7 @@ Every source the game rests on, grouped by the question it answers. Each entry s
   - About 12% of the planned sky observed. 25 spectrograms show narrowband drifting signals at the anti-solar point, and their 10 coordinates will be re-observed. The full survey runs for years.
   - Matters: a real Schelling-point search, listening where Earth would cross its star for a neighbor.
   - Used: not yet. Bears on v2 [What Earth hears](HOLOS_GAME_CONCEPT.md#what-earth-hears). On the watch list.
+  - Rechecked 2026-12-01: still v1, an IAC talk. Its survey design and pilot are now published as [Sheikh, Hort, Cabrales et al. 2026](https://arxiv.org/abs/2611.17376), AJ 172(6), 288, [doi 10.3847/1538-3881/aeaa59](https://doi.org/10.3847/1538-3881/aeaa59), abstract read. Three pilot nights in summer 2023, 1 to 2.4 GHz: no narrowband signal fixed on the sky, limits 115 to 936 Jy. No paper on the re-observations yet.
 - **[CHIME/FRB first catalog, 2021](https://arxiv.org/abs/2106.04352)** · Published, ApJS.
   - About 800 fast radio bursts per sky per day above its threshold.
   - Matters: the sky is never silent. A watch on everything hears far galaxies first.
@@ -211,6 +224,9 @@ For sending in play: what a message costs, how far it can be read, and how long 
   - Used: v2 [Year 0 and Earth’s road to it](HOLOS_GAME_CONCEPT.md#year-0-and-earths-road-to-it).
 - **[Epoch AI, AI chip stock](https://epoch.ai/data/ai-data-centers)** · Data ([summary](https://the-decoder.com/global-ai-compute-hits-15-million-h100-equivalents-epoch-ai-finds/)).
   - About 27.6 million H100-equivalents sold by June 2026, roughly 3×10²² operations a second. The stock grows about 3.4× a year. 15 million of them draw over 10 GW.
+  - Newer, 2026-12-01: [Epoch AI, “New global AI computing capacity is doubling every 9 months”](https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling), October 29, 2026, page read. New capacity added each quarter doubles every 9.1 months (8.4 to 10.0), 2.5× a year. Additions rose from 0.83 million H100-equivalents in early 2024 to 6.33 million in the second quarter of 2026. The whole stock grew 2.6× from mid-2025 to mid-2026, down from 3.5× the year before. So the 3.4× above is the earlier year’s pace, not 2026’s. It counts sales, not chips still running, and leaves out Intel, Meta, Microsoft, Cerebras and Groq.
+    - Corrected in [Build times](HOLOS_GAME_CONCEPT.md#build-times): our two fab lines give 2.25× a Year, still under the pace seen in 2025 and 2026. No game number changes.
+    - Not swapped: Epoch’s [chip sales hub](https://epoch.ai/data/ai-chip-sales), updated November 24, 2026, gives no total stock. A sum of its sales from 2022, about 31.6 million by mid-2026, is the agent’s, not Epoch’s, and counts no retirements. 27.6 million stands.
   - Matters: where Earth’s compute starts, and how fast it can grow before power binds.
   - Used: v2 [Year 0 and Earth’s road to it](HOLOS_GAME_CONCEPT.md#year-0-and-earths-road-to-it).
 - **[McKinsey 2019, Modular construction: from projects to products](https://www.mckinsey.com/capabilities/operations/our-insights/modular-construction-from-projects-to-products)** · Report.
@@ -275,6 +291,8 @@ For sending in play: what a message costs, how far it can be read, and how long 
   - About 3,200 t reached orbit in 2025, over 80% of it by SpaceX. Starship’s later blocks aim at 100 to 200 t a flight.
   - Checked 2026-11-07, press and search summaries only ([SpacePolicyOnline](https://spacepolicyonline.com/news/starship-achieves-orbit-for-the-first-time/)): flight 12, May 22, 2026, was V3’s first, suborbital. Flight 14 reached orbit for the first time on September 28, 2026, and deployed 26 Starlink V3 satellites. Neither stage was recovered. V3 lifts about 100 t reusable, per SpaceX’s S-1 as one outlet quotes it. No price is published. A NASA chart at IAC in October 2026 puts the propellant transfer demo in early 2027 ([Wikipedia](https://en.wikipedia.org/wiki/Starship_HLS)).
     - Matters: 100 t a flight is the low end of the range used here. The range stands.
+  - Checked 2026-12-01, press ([NewSpace Economy, November 14, 2026](https://newspaceeconomy.ca/2026/11/14/starship-flight-15-historic-spacecraft-catch-successful-satellite-deployment-and-a-lost-booster/), read). Flight 15, November 13, 2026: the ship reached orbit, released 26 Starlink V3 satellites, and was caught by the tower on November 14, the first ship caught back from orbit. The booster called off its catch and was lost in the Gulf. No SpaceX source read. The propellant transfer demo is still early 2027, search summary. Artemis III, the docking test in Earth orbit, is aimed at May to September 2027 ([Aerospace America, October 23, 2026](https://aerospaceamerica.aiaa.org/nasa-eyeing-year-end-tanking-test-and-summer-2027-launch-for-artemis-iii/), read by the agent).
+    - Matters: a ship caught whole from orbit is the reuse our cheap lift assumes. The range stands.
   - Matters: v1’s 40 kt a year is about twelve times 2025’s lift, a few hundred Starship flights.
   - Used: v2 [Year 0 and Earth’s road to it](HOLOS_GAME_CONCEPT.md#year-0-and-earths-road-to-it).
 - **[ESA space environment statistics](https://sdup.esoc.esa.int/discosweb/statistics/)** · Data, read 2026-10-10, updated the day before.
@@ -411,6 +429,8 @@ For sending in play: what a message costs, how far it can be read, and how long 
   - Used: [data/hosts-50ly.csv](data/hosts-50ly.csv).
 - **[NASA Exoplanet Archive, planetary systems composite](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html)** · Data, fetched October 2026.
   - 227 known planets within 50 ly, with masses, orbits and eccentricities.
+  - **Gliese 48 b retracted, checked 2026-12-01.** The archive marked Gl 48 b a false positive planet on November 19, 2026, “based on the withdrawn discovery paper” ([archive news](https://exoplanetarchive.ipac.caltech.edu/docs/exonews_archive.html), read). It had listed it as new on July 30, 2026: 8.1 Earth masses at 0.175 AU round a red dwarf 26.9 ly away, in the warm zone. Now 226 planets within 50 ly, 32 in a warm zone. The archive counts 6,473 confirmed planets in all on 2026-12-01 (its TAP service, queried by the agent).
+    - Used: removed from game/data/planets-50ly.json and from the tour’s count, game/lib/sim/tour.ts. Not yet out of game/data/sim-hosts.json, where it still keeps drawn worlds off its orbit and sets Gliese 48’s tug floor at 2.38 m/s, not 2.47. Taking it out changes seed 3, which gains a drawn world there, so the shipped worlds must be rebuilt from calcs. See To check.
   - Matters: a host is dropped when a known planet of 10 Earth masses or more crosses its warm zone.
   - Used: data/hosts-50ly.csv.
   - **The Universe section's Worlds flight, 2026-11-10** · the same 227 planets, placed at their stars and flown to nearest first, each with its mass, its orbit against ours, whether that orbit lies in its star's warm zone (Kopparapu et al. 2013's conservative edges, as calcs/hosts.py), and how it was found. 189 by their star's wobble, 31 by transit, 5 imaged, 1 by astrometry, 1 by timing; 33 in a warm zone, giants among them. Only the real shows there: the drawn worlds left the flights the same day (user's call, option b).
@@ -538,6 +558,7 @@ Anchors for [the project audit](HOLOS_PROJECT_AUDIT.md).
   - **[LUVOIR final report](https://arxiv.org/abs/1912.06219)**, chapters 1 and 12, read by the agent. NASA told the team to assume Phase A from January 1, 2025. Launch November 2039: 15.6 years to the end of commissioning, with 791 days of reserve. A technology plan of about 5 years comes first. 27.8 t as designed, 37.4 t with growth.
     - Matters: about 20 years from start to work. The game’s 18 Years and about 40 t hold.
   - **Habitable Worlds Observatory, 2026.** Read by the agent: NASA hopes to launch in the late 2030s or early 2040s (Space.com, January 12, 2026). Its FY26 budget was $150M. The FY27 request in April 2026 was $5M, and a House committee in May 2026 required no less than FY26’s (SpacePolicyOnline, May 13, 2026). Not yet law. No links kept.
+    - Checked 2026-12-01, read by the agent: the Senate’s FY27 bill, released November 12, 2026, gives $300M. The House’s gives $150M, the request $5M. Nothing is law. A stopgap runs to December 11, and another into early 2027 is likely ([SpacePolicyOnline](https://spacepolicyonline.com/news/senate-appropriations-cjs-subcommittee-proposes-24-9-billion-for-nasa-in-fy2027/), [Planetary Society](https://www.planetary.org/space-advocate/space-advocate-november-2026)). The two disagree on whether the subcommittee or the full committee wrote it.
   - **[Sonntag 2026, lunar mass drivers](https://www.afpc.org/uploads/documents/Special_Report_-_Strategic_Implications_of_Lunar_Mass_Drivers-5.27.26.pdf)** · AFPC special report, May 2026, read in full by the agent. A 1 t quenchgun of about 372 t, landed in 4 loads, firing 1 t every 2 minutes at 20 MW: about 263 kt a year. No build time. Its author told Space.com a working system could come by the mid-2030s, if funded.
   - **A Chinese rotating launcher, 2024.** Shanghai Institute of Satellite Engineering, via Universe Today, read by the agent. 80 t, two launches a day, key parts by 2030, full scale by 2045.
   - Matters: about 20 years to a full-scale lunar launcher, from the one dated plan. The game’s 24 Years and 600 kt a year hold. An advocate’s 10 years is faster.
@@ -753,7 +774,7 @@ What Sol’s own instruments have found nearby. For v2 open question 3.
   - Used: not yet.
 - **Tau Ceti, rechecked 2026-11-07** · Search summaries. No 2026 velocity paper settles its planets. NASA’s archive flags e as a false positive, and g, h and f as confirmed but controversial. One unrefereed March 2026 preprint on ResearchGate is not logged. Delta Pavonis and Beta Hydri: nothing new. Gaia DR4 is the next likely update for both.
 - **[The Wow! signal, revised](https://arxiv.org/abs/2508.10657)** · 1977. Archival Ohio SETI data put it above 250 Jy at 1420.726 MHz, from two fields near 19h26m, −27°. Méndez and colleagues propose a hydrogen cloud brightened by a flare ([part I](https://arxiv.org/abs/2408.08513)). Rechecked 2026-11-07: part II is still “to be submitted to ApJ”.
-- **[3I/ATLAS](https://aasnova.org/2026/01/28/monthly-roundup-interstellar-visitor-3i-atlas/)** · An interstellar comet, found July 2025. Its water is rich in deuterium and it may be older than the Sun ([ESO](https://www.eso.org/public/news/eso2608/)). Its push off course fits ordinary outgassing ([preprint](https://arxiv.org/abs/2511.07450)). A radio search found only human interference ([report](https://www.sciencedaily.com/releases/2026/06/260621060309.htm)). That ATA search is published, AJ 172(1):1, June 2026, [doi 10.3847/1538-3881/ae6651](https://doi.org/10.3847/1538-3881/ae6651), search summary. FAST found nothing ([arXiv 2603.19023](https://arxiv.org/abs/2603.19023), search summary. Published, ApJ 1006, 163, July 22, 2026, by arXiv’s record, checked 2026-12-01), and Breakthrough Listen at Green Bank found nothing down to 100 mW ([arXiv 2512.19763](https://arxiv.org/abs/2512.19763), preprint, submitted to RNAAS). Checked 2026-11-07.
+- **[3I/ATLAS](https://aasnova.org/2026/01/28/monthly-roundup-interstellar-visitor-3i-atlas/)** · An interstellar comet, found July 2025. Its water is rich in deuterium and it may be older than the Sun ([ESO](https://www.eso.org/public/news/eso2608/)). Its push off course fits ordinary outgassing ([preprint](https://arxiv.org/abs/2511.07450)). A radio search found only human interference ([report](https://www.sciencedaily.com/releases/2026/06/260621060309.htm)). That ATA search is published, AJ 172(1):1, June 2026, [doi 10.3847/1538-3881/ae6651](https://doi.org/10.3847/1538-3881/ae6651), search summary. FAST found nothing ([arXiv 2603.19023](https://arxiv.org/abs/2603.19023), search summary. Published, ApJ 1006, 163, July 22, 2026, by arXiv’s record, checked 2026-12-01), and Breakthrough Listen at Green Bank found nothing down to 100 mW ([arXiv 2512.19763](https://arxiv.org/abs/2512.19763), preprint, submitted to RNAAS). Checked 2026-11-07. Two late-October 2026 preprints, abstracts read by the agent 2026-12-01: its push off course holds far from the Sun, and water, a more volatile ice or a very volatile one all fit it ([Królikowska et al., arXiv 2610.38485](https://arxiv.org/abs/2610.38485), accepted by A&A). Its dust is almost all glassy silicate, crystals under 5.3%, so it was barely heated ([Thomas, Kelley et al., arXiv 2610.37540](https://arxiv.org/abs/2610.37540), submitted to ApJL).
 - **Gliese 12 b** · 39.7 ly. Published: [Kuzuhara et al. 2024](https://arxiv.org/abs/2405.14708), ApJL 967, L21, and [Turner et al. 2025](https://arxiv.org/abs/2506.20564). Abstracts read 2026-10-12.
   - A world 0.93 to 0.96 Earth radii and about 0.95 Earth masses, every 12.76 days around a quiet M3 star. About 315 K with no air. Rocky, and unlikely to have kept its first gas.
   - Matters: the nearest known temperate Earth-size world that crosses its star. Its air is unread.
@@ -786,6 +807,8 @@ What Sol’s own instruments have found nearby. For v2 open question 3.
   - Used: the Gliese 12 b follow-up in the first mock. Its cool day side is the mock’s.
   - **[Gillon et al. 2026, TRAPPIST-1 b and c phase curves](https://arxiv.org/abs/2509.02128)** · Published, Nature Astronomy 10, 674 (2026). Search summary only, added 2026-11-07. No thick air on either. b’s day side is about 490 K, like bare rock. c’s is about 369 K, a thin oxygen air or a bright bare surface.
   - **[GJ 3929 b, the first complete Rocky Worlds DDT data set](https://arxiv.org/abs/2606.07511)** · Preprint, June 2026. Search summary only, added 2026-11-07. Eclipse ratio 0.87 ± 0.09, bare rock or an air that moves little heat. Published since, checked 2026-12-01 on arXiv’s record: ApJL, [doi 10.3847/2041-8213/ae8018](https://doi.org/10.3847/2041-8213/ae8018), v2 of July 31, 2026. Volume not read. The earlier 2025 paper is now ApJ 995, L52. No 2026 DDT result found for LTT 1445 A b, Gliese 12 b or LHS 1140 b. TRAPPIST-1 e’s 15-transit follow-up has no result yet.
+  - **[Ih, Kanodia et al. 2026, LTT 1445 A b and c in eclipse](https://arxiv.org/abs/2611.17300)** · Preprint, November 12, 2026, submitted to AAS Journals. Abstract read 2026-12-01. Rocky Worlds DDT, MIRI at 15 µm. Planet b glows at about 528 K, a dark bare rock. Carbon dioxide under 0.6 mbar and the whole air about 0.1 bar or less, “no substantial atmosphere”. Planet c rules out only thick carbon dioxide air, 1 bar or more. Planet b is the closest yet to the cosmic shoreline seen in eclipse, so the shoreline can’t lie much farther toward the airless side than predicted.
+    - Matters: confirms LTT 1445 A b as airless, as the list below already has it, and the shoreline our draw uses.
 - **Observations and studies in the first mock, added 2026-10-12.** Seven of them and two arrivals fill the first session’s quiet half-minutes. From 2026-10-13 the ones that only read old records are studies, which the Mind runs on its own.
   - Real, as logged here: Gliese 12 b, Barnard’s four worlds, Tau Ceti’s four signals, Epsilon Indi’s giant, LHS 1140 b, Fomalhaut’s clouds.
   - The mock’s own: the reading each observation returns in 2040. Which two Tau Ceti signals hold, the limit inside Epsilon Indi’s giant, Gliese 12 b’s cool day side, how firm LHS 1140 b’s air is, and Fomalhaut’s shared orbit.
@@ -830,6 +853,7 @@ What Sol’s own instruments have found nearby. For v2 open question 3.
   - The test that settles it needs the core on Earth.
   - **Mars Sample Return** · The FY2026 spending bill, passed January 2026, does not fund NASA’s program. Press, search summaries only.
   - **China’s Tianwen-3** · Launch in 2028, samples back in 2031, in flight hardware development since March 2026. Press, search summaries only.
+  - Checked 2026-12-01: NASA showed a “Perseverance Sample Retrieval Architecture” to MEPAG on November 9, 2026. A strategy team starts in January 2027 and reports in winter 2027 to 2028. No return date ([EarthSky, November 17, 2026](https://earthsky.org/space/mars-sample-return-nasa-perseverance-rover-psra/), read by the agent, press).
   - Matters: a direct test of how common life is. Holos treats life as solved, common where conditions allow. A second origin on Mars would back that, and its absence would not overturn it.
   - Used: not yet.
 - **[Seavey et al., March 2026](https://arxiv.org/abs/2603.11017)** · Preprint.
@@ -1387,6 +1411,7 @@ Gathered 2026-10-26 for four candidate builds. Numbers marked *ours* are this pr
 - **[SPHEREx, the all-sky spectral survey](https://irsa.ipac.caltech.edu/Missions/spherex.html)** · Data, NASA, Caltech and IPAC. Read through search summaries, 2026-11-07.
   - Maps the whole sky in 102 infrared colours from 0.75 to 5 µm. The first all-sky map was done in December 2025. Three more passes follow in its two-year primary mission.
   - Images go public weekly, within about 60 days of being taken, at IRSA. A full-sky map in all 102 colours was promised after the first year. Catalogs of stars and planet hosts come about 3 years after launch, which was March 2025.
+  - Released 2026-11-12: SPHEREx’s first data release, DR1, at [IRSA](https://irsa.ipac.caltech.edu/news.html), news page read by the agent. Its first two surveys reprocessed, and an all-sky cube in 102 colours from 0.75 to 5.0 µm, in 12,288 tiles (DOIs 10.26131/IRSA678 and IRSA679). The star and planet-host catalogs are still to come. The next release is planned for late 2027.
   - Matters: a new screen for odd stars with excess warm heat, alongside WISE. It is too short in wavelength for cold haloes. No warm-star search has used it yet.
   - Used: not yet.
 - **[ESA 2020, SPICA withdrawn](https://sci.esa.int/web/cosmic-vision/-/spica-no-longer-candidate-for-esa-s-m5-mission-selection)** and **[Origins Space Telescope, JATIS 2021](https://www.ipac.caltech.edu/publication/2021JATIS...7a1014L)** · Published.
@@ -1630,6 +1655,7 @@ Gathered 2026-10-26 for a late game: a black hole in the outer Solar System, the
 - **Rubin’s LSST began 30 June 2026** ([news, August 2026](https://spacedaily.com/t-rubin-direct-test-planet-nine-2026/)). No Planet 9 so far. A planet seen ends the idea. Clustering with no planet seen helps it.
   - Rechecked 2026-11-07. Rubin’s first dwarf planet candidate, 2026 ED138, was announced October 27, 2026: about 46 AU out, 600 to 1,500 km, preliminary, tilted about 25°, a hot classical object. Not Planet 9 related ([Rubin](https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate), read, press).
   - Rubin’s schedule ([early science](https://rubinobservatory.org/for-scientists/resources/early-science), read): the Prompt Products Database November 30, 2026. A full second data preview, DP2, in December 2026. Prompt images January to March 2027. DR1 July to November 2028. On the watch list.
+  - Checked 2026-12-01, the same page, updated November 30, read by the agent: the Prompt Products Database is out. DP2’s images are now aimed at December 15, 2026. No Planet 9 result.
 - *Ours:* 4.4 cm across at 5 Earth masses, 0.004 K, so it grows and never evaporates. Fed 2.7 g a second at 10% efficiency, it gives 24 TW, all of Earth’s 2040 energy. Its Eddington limit is about 10²⁶ W, so feeding is the limit, not its light. At 150 km/s, 500 AU is 16 Years. Light lag 2.9 days. Power is better used there than beamed home: a 10 m mirror’s beam is 18,000 km wide at Earth.
 
 ### Using a black hole
@@ -2320,6 +2346,9 @@ The first screen, before Earth wakes, flies from Earth out to the Local Group an
   - The authors call it inconclusive. Andromeda’s proper motion error must fall to about 2 µas a year to settle it.
   - Matters: the main challenge to the coin flip. Evidence is split between Sawala et al. 2025 and this.
   - Used: not adopted. Picked 2026-11-07: the card keeps the coin flip, since the authors call their own result inconclusive. Recheck after Gaia DR4 tightens Andromeda’s motion.
+- **[Zhou, Zhang, Liao et al. 2026, Hubble expansion and the merger](https://arxiv.org/abs/2610.38490)** · Published, ApJ 1012, 247, [doi 10.3847/1538-4357/aebebe](https://doi.org/10.3847/1538-4357/aebebe). Abstract read by the agent, 2026-12-01.
+  - Cosmic expansion barely matters if Andromeda’s sideways speed is low. Above 66.5 km/s it delays the merger and may change the outcome. No merger odds given.
+  - Matters: neither reading of the card changes. Still waiting on Gaia DR4.
 - **Reach’s tap cards** · Reference. The center at 27,000 light-years and Sagittarius A* near four million Suns are GRAVITY 2022, as the atlas has them. The Tarantula as the Local Group’s brightest star-forming region, and the [Magellanic Stream](https://en.wikipedia.org/wiki/Magellanic_Stream) trailing the two Clouds, are textbook. Distances are the Local Volume Database’s, rounded.
 - **The Sun’s small bodies** · Reference.
   - The asteroid belt from 2.1 to 3.3 AU, with the [Kirkwood gaps](https://en.wikipedia.org/wiki/Kirkwood_gap) at Jupiter’s 3:1, 5:2 and 7:3, and the [Jupiter trojans](https://en.wikipedia.org/wiki/Jupiter_trojan) 60° ahead and behind.
@@ -2530,6 +2559,7 @@ Sample prices.
   - Rechecked 2026-11-07, press and search summaries:
     - OHISAMA has not launched. Its rocket, Space One’s Kairos, failed its third flight in March 2026 ([Space.com](https://www.space.com/space-exploration/private-spaceflight/japan-startup-space-one-kairos-third-launch)). One explainer says OHISAMA rides flight 5, unconfirmed.
     - Aetherflux, renamed Cowboy Space in May 2026, launched Reason-1 on Transporter-18 on October 1, 2026, with a kilowatt-class infrared laser. No beaming result yet ([Highways Today](https://highways.today/2026/10/01/cowboy-space-orbital-power-beaming/)).
+  - Rechecked 2026-12-01, search summaries: no beaming result from Reason-1. OHISAMA and Kairos have not flown. Star Catcher’s Protostar, on the same launch, beams power between satellites, and has no result yet either ([Via Satellite](https://www.satellitetoday.com/space-economy/2026/09/28/star-catcher-gets-ready-for-next-protostar-mission-on-spacex-transporter-18/)).
     - China ran a ground test in May 2026, about 1.18 kW over more than 100 m. Its roadmap now reads a megawatt-class demo in orbit by 2030 and gigawatt-class by 2050 ([pv magazine](https://www.pv-magazine.com/2026/05/20/china-conducts-first-experiments-for-space-based-solar-power-plants/)). This differs from the 10 MW by 2035 above. Neither is a commitment.
     - UK: a Space Energy Initiative white paper, August 2026, asks the government to co-fund an orbital demonstrator ([SmallSat News](https://smallsatnews.com/2026/08/17/space-energy-initiative-calls-for-uk-co-funding-of-orbital-solar-power-demonstrator/)). CASSIOPeiA’s demo craft is about 70.5 t, and the full design 2,000 t, as above. Caltech: nothing new.
     - Matters: still no plant committed. The first beams from orbit are watts to a kilowatt.
@@ -2545,6 +2575,7 @@ Sample prices.
   - [Lu and Love 2005](https://arxiv.org/abs/astro-ph/0509595), Nature: a 20 t craft hovering near an asteroid tows it by gravity, over years.
   - [Moore et al. 2024](https://www.sci.news/physics/x-ray-asteroid-deflection-13281.html), Nature Physics: X-rays from Sandia’s Z machine pushed silica targets to 70 m/s. A stand-in for a nuclear push.
   - [Hera](https://www.esa.int/Space_Safety/Hera/ESA_s_Hera_targets_early_arrival_at_Didymos_asteroids) reaches Didymos in November 2026. *Arrived* November 5, 2026, with a first close image from about 60 km. It first resolved the two bodies on October 18 from about 1,280 km ([ESA](https://www.esa.int/Space_Safety/Hera/First_light_Hera_resolves_two_asteroids_instead_of_one), search summary, [TechTimes](https://www.techtimes.com/articles/330121/20261105/esa-hera-reaches-asteroid-didymos-first-close-image-shows-side-dart-never-photographed.htm), read, press). No Dimorphos mass yet. Radio science measures it, and the full push factor comes after close operations, which run at least through June 2027. Detailed images of both bodies are due November 25. DART’s 3.6, range 2.2 to 4.9, stands for now. RAMSES passed critical design review February 6, 2026, and OHB Italia signed an €81.2M contract February 10 ([ESA](https://www.esa.int/ESA_Multimedia/Images/2026/02/Ramses_contract_signature_10_February_2026)). JAXA and ESA agreed May 8, 2026: JAXA gives an H3, the solar array and the thermal imager. Launch is spring or October 2028 by source. Apophis passes April 13, 2029, and OSIRIS-APEX meets it after. Search summaries. [RAMSES](https://en.wikipedia.org/wiki/Ramses_(spacecraft)) and [OSIRIS-APEX](https://svs.gsfc.nasa.gov/20414) meet Apophis in 2029.
+    - Checked 2026-12-01: [ESA, November 25, 2026](https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact), read, press. DART left a crater “the size of a sports stadium” across the whole width of Dimorphos, which is now “tumbling wildly in its orbit”. The rest of its face looks as it did in 2022. Hundreds of boulders a few metres across orbit the pair. No mass and no push factor yet, so 3.6 stands. Hera closes to about 13 km in December 2026 and releases its two small craft, Juventas and Milani, in January 2027. First images from 60, 56 and 28.5 km: [DLR, November 12, 2026](https://www.dlr.de/en/latest/news/2026/hera-spots-its-target-a-first-glimpse-into-the-study-of-the-didymos-binary-asteroid-system), read by the agent.
   - Matters: by Year 0 Earth knows nearly every large asteroid. Defense is a cheap build that matters only if a rock comes.
 - **[Bandyopadhyay et al., Lunar Crater Radio Telescope, NIAC Phase II](https://ntrs.nasa.gov/citations/20250001334)** · Study. Full text read, mass tables not.
   - A wire dish 350 m across in a 1.3 km crater, 4.7 to 47 MHz. Reflector 415 kg, receiver 90 kg. About $2.6B with its lander.
@@ -2603,6 +2634,7 @@ Sample prices.
 - **[Commonwealth Fusion Systems, SPARC](https://en.wikipedia.org/wiki/SPARC_(tokamak)) and [ARC](https://www.ans.org/news/tag-cfs)** · Preliminary, press and the company.
   - SPARC’s first of 18 magnets went in January 2026. First plasma slipped from 2025 to 2027.
   - Rechecked 2026-11-07, search summary: first plasma still 2027, with Q over 1 to follow. A $1B raise in August 2026 is unverified.
+  - Rechecked 2026-12-01, search summaries: first plasma still 2027. At the APS plasma meeting in early November 2026, CFS showed two routes to Q over 1, at full field or at about 8 to 9 T with better control (secondary report). Helion: nothing new. Orion is still aimed at 2028, and one summary quoting “by 2029” is unconfirmed. NIF: no new record.
   - ARC, 400 MW, is sited beside Dominion’s Chesterfield station in Virginia, for the early 2030s.
   - Matters: the first plants stand near our Year 0, so a fleet can start then.
 - **[Helion, Polaris and Orion](https://techcrunch.com/2026/02/13/fusion-startup-helion-hits-blistering-temps-as-it-races-toward-2028-deadline/)** · Preliminary, press, February 2026.
@@ -2648,6 +2680,7 @@ Sample prices.
   - [Atlas Data Storage](https://www.blocksandfiles.com/ai-ml/2025/05/06/twist-bioscience-launches-atlas-to-bring-dna-storage-to-market/1603664), spun out of Twist Bioscience with $155 million, aims to show 13 TB in a drop of liquid. Not shown yet.
   - The pasted note named Scality as a partner. Not confirmed here.
   - Matters: a second route to long archives. These are plans, not products.
+  - Checked 2026-12-01, search summary only ([Dark Reading](https://darkreading.com/data-privacy/biomemory-launches-dna-shield)): Biomemory launched “DNA Shield” on October 15, 2026, a managed DNA storage service, with pilots running to mid-2027. The first product, as planned. Its data-center appliances are still about 2030.
 - Used: the Trojan Vault, a build since 2026-10-28, after the Moon Vault, in [HOLOS_GAME_CONCEPT.md](HOLOS_GAME_CONCEPT.md#build-times) and `game/lib/game/plan.ts`. The map draws L4 in its true direction, 6 million km out.
 
 ### A rock coming, 2026-10-28
@@ -3462,49 +3495,74 @@ A research agent read these, for what a far-side array would hear of the storms 
 - Why it matters: the array would settle a question open in 2026, and an honest look found no way to turn storms into a world’s odds of air.
 - Used, 2026-11-12: star storms heard by the Far-Side Array, in [HOLOS_GAME_CONCEPT.md](HOLOS_GAME_CONCEPT.md#the-realistic-premise). `calcs/senses.py` holds the law, the floor and the count that settles it. Our universe’s answer is this project’s pick from the evidence above: storms do not follow flares. No world’s odds move.
 
+### Monthly recheck, 2026-12-01
+
+Four agents searched results since 2026-11-07, each told to give a link and say how it was read. What has no home above is here.
+
+- **Gaia DR4** · The date holds: December 2, 2026, 12:00 CET ([Gaia news](https://www.cosmos.esa.int/web/gaia/news), read by the agent). No results yet.
+- **Roman** · Science commissioning began October 22, 2026, and the instruments are aligned. First public images in early 2027 ([NASA’s Roman blog](https://science.nasa.gov/blogs/roman/), November 13, 2026, excerpt read by the agent). Its coronagraph saw first light on September 22, 2026. No Epsilon Eridani b image yet.
+- **[Matthews et al. 2026](https://arxiv.org/abs/2603.08780)** on Epsilon Indi Ab · still accepted, ApJL, no journal reference.
+- **JWST’s look at Alpha Centauri A’s S1** · still nothing published.
+- **[Xuan et al. 2026, true masses of 13 cold Jupiters round red dwarfs](https://arxiv.org/abs/2611.31057)** · Preprint, November 23, 2026, submitted to AAS Journals. Abstract read by the agent. First true masses for GJ 328 b, GJ 649 b, GJ 849 b and c, and GJ 9066 c. HIP 79431 B is a brown dwarf. Not read here. See To check.
+- **[Smith, McConnachie et al. 2026, four Milky Way companions from UNIONS](https://arxiv.org/abs/2611.34775)** · Preprint, November 25, 2026. Abstract read by the agent. Two likely faint dwarf galaxies, Boötes VI and Draco III, both 100 kpc or more out, and two fainter clusters.
+  - Matters: none is among our ten galaxies.
+- **Local Volume Database** · Still v1.1.2 by its tags, read by the agent through git. Its main branch has many commits since, to November 30, with new satellites and a WLM proper motion. A new release may come soon. We stay pinned to v1.1.2.
+- **HYG** · still 4.1. **GCNS** · no successor yet, and DR4 may bring one.
+- **Nearest black holes** · nothing new. Gaia BH1, about 1,560 ly, is still the nearest known. [Bambi 2026](https://arxiv.org/abs/2607.10982) is still v1.
+- **[IEA World Energy Outlook 2026](https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html)** · November 19, 2026, search summary only, the IEA page refused. Data centers reach about 1,000 TWh by 2030 in its stated policies case. Not used. The IEA’s Energy and AI figures stay April’s.
+- **Planetary defense** · NEO Surveyor still no earlier than September 2027. RAMSES launches April 2028. No rock with a Torino rating above zero. Search summaries.
+- **Firefly’s [Blue Ghost Mission 2](https://fireflyspace.com/blue-ghost-mission-2)**, carrying LuSEE-Night · no earlier than 2027, page read by the agent. **AstroForge** · its own page now says DeepSpace-2 launches in 2027 ([AstroForge](https://www.astroforge.com/payload), read by the agent). **Chang’e-7** slipped to 2027, search summary.
+
 ## Watch list
 
-Results the design is waiting on, in date order. Check each when its date comes. Rewritten 2026-11-07 from that day’s sweep.
+Results the design is waiting on, in date order. Check each when its date comes. Rewritten 2026-12-01 from that day’s sweep. Resolved since 2026-11-07: Hera’s first close images, which show the crater but no mass. Rubin’s Prompt Products Database, out November 30. Biomemory’s first DNA storage, launched October 15. SPHEREx’s all-sky map in 102 colours, out November 12.
 
-- **Hera’s detailed images of Didymos and Dimorphos** · November 25, 2026. Hera arrived November 5. Its Dimorphos mass and the final DART push factor follow in early to mid 2027, with close operations through June 2027. Replaces 3.6, range 2.2 to 4.9.
-- **Rubin’s Prompt Products Database** · November 30, 2026. **DP2**, the full second data preview, December 2026. Prompt images January to March 2027. **DR1** July to November 2028. Tests Planet 9 and the Kuiper Belt’s tilt.
-- **[Gaia DR4](https://www.cosmos.esa.int/web/gaia/dr4)** · December 2, 2026, 12:00 CET. The archive is dark from November 25. 66 months of data, epoch astrometry, more than 60 papers, the first large set of planets found by astrometry, and about 30 black hole pairs predicted. Rebuild the census after release and validation, per v1’s migration notes, and recheck the host list, the leads, the FLAME ages, Delta Pavonis and Beta Hydri. It may tighten Andromeda’s proper motion. Prepare with [Yahalomi et al. 2026, “Preparing for the Gaia DR4 Epochalypse”](https://arxiv.org/abs/2611.06915), November 4, 2026, read, which simulates epoch astrometry for companion fits.
-- **Cowboy Space’s Reason-1 power beaming** · late 2026. A kilowatt-class laser launched October 1, 2026.
-- **Biomemory’s first commercial DNA storage** · second half of 2026, by its own plan.
+- **[Gaia DR4](https://www.cosmos.esa.int/web/gaia/dr4)** · December 2, 2026, 12:00 CET. 66 months of data, epoch astrometry, more than 60 papers, the first large set of planets found by astrometry, and about 30 black hole pairs predicted. Rebuild the census after release and validation, per v1’s migration notes, and recheck the host list, the leads, the FLAME ages, Delta Pavonis and Beta Hydri. It may tighten Andromeda’s proper motion, which decides Andromeda’s card. Prepare with [Yahalomi et al. 2026, “Preparing for the Gaia DR4 Epochalypse”](https://arxiv.org/abs/2611.06915), read 2026-11-07.
+- **The HWO budget** · a stopgap ends December 11, 2026, and another into early 2027 is likely. The Senate gives $300M, the House $150M.
+- **Rubin’s DP2 images** · December 15, 2026. Prompt images January to March 2027. **DR1** July to November 2028. Tests Planet 9 and the Kuiper Belt’s tilt.
+- **Hera’s closer look** · about 13 km from the pair in December 2026. Juventas and Milani go down in January 2027. Dimorphos’s mass and the final DART push factor follow in early to mid 2027, with close operations through June 2027. Replaces 3.6, range 2.2 to 4.9.
+- **Cowboy Space’s Reason-1 power beaming** · late 2026. A kilowatt-class laser launched October 1, 2026. No result as of 2026-12-01.
 - **The Terra Hunting Experiment’s start** · January 25 and 26, 2027, a Royal Society talk on the HARPS3 repair. Its cryostat exploded at first light in June 2026.
-- **JWST programme 12628, Alpha Centauri A’s S1** · any time. Observed August 11 and 12, 2026, data archived, completed. Not published as of 2026-11-07. Check the winter AAS meeting, January 2027. Adopt the result for candidate S1.
-- **Roman’s coronagraph** · science operations early 2027, first planet images through 2027. Watch for Epsilon Eridani b, which needs 2 × 10⁻⁹.
+- **JWST programme 12628, Alpha Centauri A’s S1** · any time. Observed August 11 and 12, 2026. Not published as of 2026-12-01. Check the winter AAS meeting, January 2027. Adopt the result for candidate S1.
+- **Roman’s first images** · early 2027. Its coronagraph’s first planet images through 2027. Watch for Epsilon Eridani b, which needs 2 × 10⁻⁹, best seen early 2027 to early 2028.
 - **Starship’s propellant transfer demo** · early 2027, per a NASA chart at IAC.
-- **PLATO launch** · early 2027, January or March by source. Slipped from December 2026.
+- **PLATO launch** · March 2027 by DLR, April by ESA’s page.
 - **JAXA’s OHISAMA** · fiscal 2026, which ends March 2027. The first beam of power from orbit to the ground at about 1 kW. Waits on Space One’s Kairos reaching orbit.
-- **LuSEE-Night** · no earlier than 2027. The first radio telescope on the far side.
+- **Artemis III**, the docking test with both landers · May to September 2027. Artemis IV’s landing, 2028.
+- **LuSEE-Night** · no earlier than 2027, on Blue Ghost Mission 2. The first radio telescope on the far side.
 - **SPARC’s first plasma**, then Q over 1 · 2027.
-- **Artemis III**, the docking test with both landers · summer 2027. Artemis IV’s landing, 2028.
-- **AstroForge’s Vestri** on IM-3 · 2026 or 2027. **Karman+’s High Frontier** · 2027 or later.
+- **AstroForge’s DeepSpace-2** · 2027, by its own page. **Karman+’s High Frontier** · 2027 or later.
 - **The UN’s next World Population Prospects** · possibly July 11, 2027, unconfirmed.
 - **NEO Surveyor** · no earlier than September 2027.
 - **Siwarha, Betelgeuse’s companion, back in view** · 2027.
-- **SPHEREx’s planet-host and star catalogs** · about March 2028, three years after launch. Its full 102-colour sky map was promised after its first year, from about March 2026. Not yet confirmed released.
+- **SPHEREx’s second release** · late 2027. Its planet-host and star catalogs · about March 2028.
+- **NASA’s Mars sample strategy** · the team reports in winter 2027 to 2028.
 - **Helion’s Orion, power for Microsoft** · 2028 or 2029 by source.
 - **Tianwen-3 launch** · 2028, carrying China’s Mars sample return. Samples back on Earth in 2031. A test of past life on Mars, by another route than NASA’s.
-- **RAMSES launch** · spring or October 2028. **Apophis’s flyby**, April 13, 2029, with OSIRIS-APEX after.
+- **RAMSES launch** · April 2028. **Apophis’s flyby**, April 13, 2029, with OSIRIS-APEX after.
 - **IPCC AR7 Working Group I** · proposed for April or May 2028, timeline not agreed, search summary.
 - **ELT first light** · March 2029.
 - **Each year:** the IEA’s energy and AI figures each April, the WMO decadal update each May, the Energy Institute’s Statistical Review each June.
 - **No date yet:**
-  - **Saide, Garrett and Heeralall-Issur, “Modelling Earth’s Radio Leakage: Detectability of Civilian and Military Radar Systems”** · in preparation, still not posted 2026-11-07. Its observing times set v2’s odds of Earth being heard.
-  - **Epsilon Indi Ab’s air** · Matthews et al. accepted in ApJL, Kravtchenko et al. still a preprint. Feed Earth’s leads (v2 open question 3).
-  - **TRAPPIST-1 e’s 15-transit JWST programme**, and the remaining **Rocky Worlds** targets, LTT 1445 A b and perhaps Gliese 12 b.
+  - **Saide, Garrett and Heeralall-Issur, “Modelling Earth’s Radio Leakage: Detectability of Civilian and Military Radar Systems”** · in preparation, still not posted 2026-12-01. Its observing times set v2’s odds of Earth being heard.
+  - **Epsilon Indi Ab’s air** · Matthews et al. accepted in ApJL, Kravtchenko et al. still a preprint, now v2. Feed Earth’s leads (v2 open question 3).
+  - **TRAPPIST-1 e’s 15-transit JWST programme**, and **Gliese 12 b**, the last Rocky Worlds target. LTT 1445 A b is in: bare rock.
   - **The Hephaistos candidates’ follow-up** with JWST or ALMA: A, B, D, I and the rest.
   - **The ATA anti-solar point re-observations** of 10 coordinates.
-  - **HWO** · congressional language and the FY27 appropriation.
+  - **The next Local Volume Database release**, after v1.1.2. Diff our ten galaxies.
   - **China’s Hongmeng** far-side array.
   - **NIF’s 20% energy upgrade**, aiming at 30 MJ.
   - **Vaire’s first commercial reversible chips** · “later this decade”, no firm date found.
   - **Curtis et al.’s Ĝ V** · journal version, under review at ApJ.
-  - **Journal versions** of Garrett’s Slysh haloes (arXiv 2608.31153, under review at MNRAS), Turyshev 2602.04198, Gressier et al., Bennett et al., Wow! II, and the IAA declaration’s full text.
+  - **Journal versions** of Garrett’s Slysh haloes (arXiv 2608.31153, under review at MNRAS), Garrett’s ionospheric cut-off (arXiv 2611.26025, accepted by MNRAS), Croft’s VLASS search (arXiv 2611.31943), Hu et al. (arXiv 2601.14630), Turyshev 2602.04198, Kravtchenko et al., Bennett et al., Wow! II, and the IAA declaration’s full text.
 
 ## To check
+
+Added 2026-12-01, from that day’s sweep:
+
+- **Gliese 48 b in the sim.** The planet is retracted and gone from the Worlds flight, but game/data/sim-hosts.json still holds it. Refetch the archive with calcs/fetch_hosts.py, which drops it, then rerun calcs/hosts.py, export_sim_hosts.py and export_worlds.py. Seed 3 gains a drawn world at Gliese 48, airy and lifeless. A refetch also brings every other archive change since September, so diff the planets. Needs the local .cache.
+- **Xuan et al.’s true masses.** Read arXiv 2611.31057 and check GJ 328, GJ 649, GJ 849 and GJ 9066 against game/data/planets-50ly.json, whose masses are the archive’s minimums.
+- **Andromeda’s card.** Still pending from 2026-11-07. Gaia DR4 comes out tomorrow and may settle it.
 
 - Closed 2026-11-11: the seven dates of Earth’s past an old mind may show. Six held, and the last world-wide freeze moved from 650 to 635 million years ago. See A settled Galaxy.
 - Open 2026-11-11: when our kind first kept fire, which the youngest old minds show, in game/lib/sim/old-minds.ts as 300,000 years. Not yet read from a source. And that trilobites, with the first eyes, begin near 521 million years ago.
@@ -3526,7 +3584,7 @@ Added 2026-11-07, from that day’s sweep:
 - **Epsilon Indi Ab** is 7.6 Jupiters, not about 6. Check the leads.
 - **LVDB v1.1.2.** Diff the ten pinned objects and rerun scripts/prepare-galaxies.py.
 - **The SpaceNews HWO article** could not be read, HTTP 429. Read it.
-- **Epoch’s chip stock.** 27.6 million H100-equivalents by June 2026 is still the figure cited. Epoch’s [capacity insight](https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling), with data to October 19, 2026, is not read. Grace et al.’s ESPAI PDF did not parse, so it is not rechecked.
+- **Epoch’s chip stock.** 27.6 million H100-equivalents by June 2026 is still the figure cited. Closed 2026-12-01: Epoch’s [capacity insight](https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling) is read, logged under the chip stock. It corrects the 3.4× a year in the design, not the 27.6 million. Grace et al.’s ESPAI PDF did not parse, so it is not rechecked.
 - **Not checked 2026-11-07:** Metaculus returned 403. The ASML annual report, BryceTech, ESA DISCOS and HYG were not searched.
 
 - Closed 2026-10-18: Chen and Kipping 2017’s break between rock and gas, read at source: 2.0 Earth masses, +0.7 or −0.6.

@@ -88,7 +88,6 @@
 {"name": "Gliese 1151 c", "host": "Gliese 1151", "d": 26.23, "ra": 177.7305, "dec": 48.373, "mass": 10.62, "a": 0.5714, "e": null, "lum": 0.00331, "method": "wobble", "warm": false},
 {"name": "Gar b", "host": "Gar", "d": 26.35, "ra": 191.982, "dec": 9.749, "mass": 2.77, "a": 0.0171, "e": 0.0, "lum": 0.01151, "method": "wobble", "warm": false},
 {"name": "Gliese 686 b", "host": "Gliese 686", "d": 26.61, "ra": 264.477, "dec": 18.596, "mass": 6.62, "a": 0.091, "e": 0.05, "lum": 0.02951, "method": "wobble", "warm": false},
-{"name": "Gliese 48 b", "host": "Gliese 48", "d": 26.85, "ra": 15.6585, "dec": 71.678, "mass": 8.11, "a": 0.1752, "e": 0.0, "lum": 0.0273, "method": "wobble", "warm": true},
 {"name": "Gliese 1289 b", "host": "Gliese 1289", "d": 27.28, "ra": 355.782, "dec": 36.536, "mass": 6.27, "a": 0.27, "e": 0.0, "lum": 0.0055, "method": "wobble", "warm": false},
 {"name": "Gl 506 b", "host": "Gl 506", "d": 27.9, "ra": 199.6014, "dec": -18.3112, "mass": 5.1, "a": 0.0502, "e": 0.12, "lum": 0.80353, "method": "wobble", "warm": false},
 {"name": "Gl 506 c", "host": "Gl 506", "d": 27.9, "ra": 199.6014, "dec": -18.3112, "mass": 18.2, "a": 0.2175, "e": 0.14, "lum": 0.80353, "method": "wobble", "warm": false},

@@ -19,20 +19,14 @@ export type Round = {
 
 export const WATCH: Watch[] = [
   {
-    when: "2026-11",
-    name: "Hera’s close images",
-    settles: "Didymos and the crater DART left, seen whole for the first time.",
-  },
-  {
-    when: "2026-12",
-    name: "DNA archives for sale",
-    settles: "Biomemory’s first DNA storage, a medium that could outlast us.",
-    rough: true,
-  },
-  {
     when: "2026-12",
     name: "Gaia DR4",
     settles: "New star census, planets felt by their sway, nearby black hole pairs.",
+  },
+  {
+    when: "2026-12",
+    name: "Hera closes in",
+    settles: "Dimorphos from 13 km, then two small craft sent down to it in January.",
   },
   {
     when: "2026-12",
@@ -137,6 +131,51 @@ export const WATCH: Watch[] = [
 ];
 
 export const ROUNDS: Round[] = [
+  {
+    date: "2026-12-01",
+    checked: 150,
+    changed: [
+      {
+        what: "Gliese 48 b is not a planet after all. Its discovery paper was withdrawn.",
+        game: "It is gone from our map of known worlds. 226 remain within 50 light-years.",
+      },
+      {
+        what: "Hera saw the crater DART left, as wide as Dimorphos itself. The moonlet now tumbles.",
+        game: "No mass yet, so we keep DART’s push at 3.6 times.",
+      },
+      {
+        what: "The world’s AI chips grew 2.6 times last year, down from 3.5 the year before.",
+        game: "The design said 3.4. Our fab lines’ 2.25 times a Year still sits under it.",
+      },
+      {
+        what: "LTT 1445 A b, a rocky world 22 light-years away, is bare rock with no real air.",
+        game: "It fits the line we draw between worlds that keep air and worlds that lose it.",
+      },
+      {
+        what: "The VLA listened to 210,000 nearby stars for a steady broad hum, and heard none.",
+      },
+      {
+        what: "A new test for a world’s radio leakage: it fades below a set pitch that swings with each orbit.",
+      },
+      {
+        what: "A dark forest paper we cite was revised. It no longer says hiding is safest.",
+        game: "The design now says so.",
+      },
+      {
+        what: "Starship’s ship came back from orbit and was caught by its tower.",
+      },
+      {
+        what: "SPHEREx’s first map of the whole sky in 102 colors is out. Biomemory now sells DNA storage.",
+      },
+      {
+        what: "Eight papers we cited as drafts are now published.",
+      },
+      {
+        what: "Gaia’s fourth release is due December 2, a day after this check.",
+        game: "We rebuild our star census once it is checked.",
+      },
+    ],
+  },
   {
     date: "2026-11-07",
     checked: 525,
