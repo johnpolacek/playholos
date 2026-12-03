@@ -20,11 +20,6 @@ export type Round = {
 export const WATCH: Watch[] = [
   {
     when: "2026-12",
-    name: "Gaia DR4",
-    settles: "New star census, planets felt by their sway, nearby black hole pairs.",
-  },
-  {
-    when: "2026-12",
     name: "Hera closes in",
     settles: "Dimorphos from 13 km, then two small craft sent down to it in January.",
   },
@@ -131,6 +126,35 @@ export const WATCH: Watch[] = [
 ];
 
 export const ROUNDS: Round[] = [
+  {
+    date: "2026-12-03",
+    checked: 34,
+    changed: [
+      {
+        what: "Gaia DR4 is out. We rebuilt our census of the stars within 100 light-years from it.",
+        game: "A new list of host stars sits beside the old one. Each game keeps the stars it began with.",
+      },
+      {
+        what: "Within 50 light-years, 883 stars could host a neighbor, where the old list had 881. Nine came in and seven left, most of them near the edge.",
+      },
+      {
+        what: "Five Sun-like stars proved a little hotter than we thought, so each counts half as a host.",
+      },
+      {
+        what: "Gaia found no orbit at Delta Pavonis. The one-year orbit it lists at Beta Hydri is likely noise.",
+      },
+      {
+        what: "Gaia’s nearest new planet candidate circles BL Ceti, 8.8 light-years away. It is about half Saturn’s mass, and unconfirmed.",
+      },
+      {
+        what: "Gaia BH1 is 1,584 light-years away, not 1,560. Two new black hole candidates lie nearer, the closest at 657.",
+        game: "BH1, BH2 and BH3 now sit at Gaia’s new distances. BH1 stays the nearest we name until the new ones are confirmed.",
+      },
+      {
+        what: "Gaia’s new brightness for cool stars disagrees with the old by a lot. We keep the old for now.",
+      },
+    ],
+  },
   {
     date: "2026-12-01",
     checked: 150,

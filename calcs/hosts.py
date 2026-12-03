@@ -4,11 +4,17 @@ Reads the census (.cache/gcns-100ly.csv, .cache/hygdata_v41.csv) and what calcs/
 Gaia DR3 FLAME ages and luminosities, known planets from the NASA Exoplanet Archive, and red dwarf velocity surveys.
 Writes data/hosts-50ly.csv. Sources are in HOLOS_RESEARCH.md.
 """
-import csv, math, re, collections
+import csv, math, os, re, collections
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.cache'
+# Which census. dr3, the default, is the GCNS from Gaia EDR3: the catalog the game's worlds were drawn from, kept as it
+# was. dr4 is Gaia DR4, released 2026-12-02 and built by calcs/fetch_dr4.py and calcs/census_dr4.py. Each writes its
+# own file, so a game keeps the catalog it started with. Run: HOLOS_CATALOG=dr4 python3 calcs/hosts.py
+CATALOG = os.environ.get('HOLOS_CATALOG', 'dr3')
+FILES = {'dr3': dict(census='gcns-100ly.csv', flame='gaia-flame-50ly.csv', out='hosts-50ly.csv'),
+         'dr4': dict(census='gcns-100ly-dr4.csv', flame='dr4/flame-50ly.csv', out='hosts-50ly-dr4.csv')}[CATALOG]
 LY_PC = 3.261563777
 PC_50LY = 50 / LY_PC
 LY = 9.4607e15
@@ -47,7 +53,7 @@ def stars(radius_pc=None):
     Possible hosts carry a kind. The rest, white dwarfs and brown dwarfs among them, still count as companions."""
     radius_pc = radius_pc or PC_50LY
     out = []
-    for r in csv.DictReader((CACHE / 'gcns-100ly.csv').open()):
+    for r in csv.DictReader((CACHE / FILES['census']).open()):
         xyz = (float(r['xcoord50']), float(r['ycoord50']), float(r['zcoord50']))
         d = math.dist((0, 0, 0), xyz)
         if d > radius_pc: continue
@@ -64,7 +70,7 @@ def stars(radius_pc=None):
         out.append(dict(id=r['GaiaEDR3'], name='Gaia ' + r['GaiaEDR3'], kind=k, d_pc=d,
                         ra=float(r['RA_ICRS']), dec=float(r['DE_ICRS']), plx=float(r['Plx']), e_plx=float(r['e_Plx']),
                         pmra=num(r['pmRA']), pmde=num(r['pmDE']),
-                        gabs=float(r['Gmag']) + 5 * math.log10(float(r['Plx']) / 100) if r['Gmag'] else 15.0))
+                        gabs=float(r['Gmag']) + 5 * math.log10(float(r['Plx']) / 100) if r['Gmag'] else 15.0, dr4=r.get('GaiaDR4', '')))
     gaia = list(out)
     gaia_bright = 2.1                       # GCNS has nothing brighter; HYG fills these in
     for r in csv.DictReader((CACHE / 'hygdata_v41.csv').open()):
@@ -105,6 +111,12 @@ def name_from_hyg(star_list, radius_pc=None):
         s = by_id[sid]
         s['name'] = HYG_FIX.get(r['proper'], r['proper']) or ' '.join(r['bf'].split()) or r['gl'] or (r['hd'] and f"HD {r['hd']}") or (r['hip'] and f"HIP {r['hip']}") or s['name']
         s['hip'] = r['hip']
+        # Gaia's colours saturate for the brightest stars. DR4 gives Beta Hydri, a G2 subgiant, BP-RP 1.0, and the A7 star
+        # Alderamin 0.66, which made it a host. Brighter than G 3, a star's kind comes from its spectral type, as the
+        # Hipparcos stars' does. Added 2026-12-03, for DR4 only, so the DR3 file stays as games drew from it. In DR3 it
+        # would drop two hosts that DR3's saturated colours let in, Deneb Algedi (A5m) and Beta Trianguli Australis (F1).
+        if CATALOG == 'dr4' and r['spect'] and s['gabs'] + 5 * math.log10(s['d_pc'] / 10) < 3:
+            s['kind'] = kind_from_spect(r['spect'])
         named.add(sid); taken.add(r['id'])
     same = collections.defaultdict(list)                      # HYG names both stars of some pairs alike: 61 Cyg
     for s in star_list:
@@ -176,7 +188,7 @@ YOUNG = {
 # ---------- Ages, from Gaia DR3 FLAME ----------
 def flame():
     rows = {}
-    for r in csv.DictReader((CACHE / 'gaia-flame-50ly.csv').open()):
+    for r in csv.DictReader((CACHE / FILES['flame']).open()):
         rows[r['source_id']] = r
     return rows
 
@@ -243,6 +255,17 @@ def planets():
 RV_SNR, RV_NIGHTS, CARMENES_SIGMA = 6.8, 10, 3.9
 def rv_watch(star_list):
     import statistics
+    if not (CACHE / 'rv').exists():
+        out = {}
+        # CDS's file service was down on 2026-12-03, so the surveys' raw files could not be fetched again. Each red
+        # dwarf keeps the floor the DR3 build found for it, matched by DR3 ID, never by position or DR4 ID. A red dwarf
+        # new to the census gets none, which reads as unwatched: listed as a gap in HOLOS_RESEARCH.md.
+        print('  no .cache/rv: red dwarf floors carried from data/hosts-50ly.csv by DR3 ID')
+        for r in csv.DictReader((ROOT / 'data' / 'hosts-50ly.csv').open()):
+            if r['rv_floor_2026']:
+                label, n, _ = r['rv_watched_by'].split(' ')
+                out[r['id']] = (float(r['rv_floor_2026']), label, int(n))
+        return {s['id']: out[s['id']] for s in star_list if s['kind'] == 'M' and s['id'] in out}
     def j2000(s):
         return s['ra'] - s['pmra'] * 16 / 3.6e6 / math.cos(math.radians(s['dec'])), s['dec'] - s['pmde'] * 16 / 3.6e6
     def sexa(line, ra, dec):
@@ -295,6 +318,7 @@ def hipparcos(star_list):
             name, d = HIPPARCOS[s['id']]
             s.update(name=name, lum_scale=(d / s['d_pc']) ** 2, gabs=s['gabs'] + 5 * math.log10(d / s['d_pc']), d_pc=d, plx=1000 / d)
 
+DROPPED = []                                   # (id, name, kind, why) for each star main() drops, for comparing catalogs
 def main():
     s_list = stars()
     name_from_hyg(s_list)
@@ -326,21 +350,23 @@ def main():
             e = float(p['pl_orbeccen'] or 0)
             if float(a) * (1 - e) < 1.3 * outer and float(a) * (1 + e) > 0.7 * inner:
                 why = why or 'a known giant crosses the warm zone'
-        if why: dropped[(s['kind'], why)] += 1
+        if why: dropped[(s['kind'], why)] += 1; DROPPED.append((s['id'], s['name'], s['kind'], why))
         else: kept.append(dict(s, lum=lum, hz_in=inner, hz_out=outer, age=f.get('age_flame', '') if s['kind'] in 'FG' else '', weight=WEIGHT[s['kind']]))
     by_kind = collections.Counter(s['kind'] for s in kept)
     print(f"Within 50 ly: {len(kept)} stars could host a neighbor: " + ', '.join(f'{k} {by_kind[k]}' for k in 'FGKM') +
           f". Weighted, about {sum(s['weight'] for s in kept):.0f} G-star equivalents.")
     for (k, why), n in sorted(dropped.items()): print(f'  dropped {n} {k}: {why}')
-    out = ROOT / 'data' / 'hosts-50ly.csv'
+    out = ROOT / 'data' / FILES['out']
+    extra = ['dr4_id'] if CATALOG == 'dr4' else []          # the DR3 file stays as it was
     with out.open('w', newline='') as fh:
         w = csv.writer(fh)
         w.writerow(['id', 'name', 'kind', 'distance_ly', 'luminosity', 'warm_zone_au', 'age_gyr', 'weight', 'age_pub_gyr', 'age_pub_by',
-                    'rv_floor_2026', 'rv_watched_by'])
+                    'rv_floor_2026', 'rv_watched_by'] + extra)
         for s in sorted(kept, key=lambda s: s['d_pc']):
             w.writerow([s['id'], s['name'], s['kind'], f"{s['d_pc'] * LY_PC:.2f}", f"{s['lum']:.3g}",
                         f"{s['hz_in']:.2f}-{s['hz_out']:.2f}", s['age'][:4] if s['age'] else '', s['weight'], *dated.get(s['id'], ('', '')),
-                        *((f"{watch[s['id']][0]:.2f}", f"{watch[s['id']][1]} {watch[s['id']][2]} {'velocities' if watch[s['id']][1] == 'CARMENES' else 'nights'}") if s['id'] in watch else ('', ''))])
+                        *((f"{watch[s['id']][0]:.2f}", f"{watch[s['id']][1]} {watch[s['id']][2]} {'velocities' if watch[s['id']][1] == 'CARMENES' else 'nights'}") if s['id'] in watch else ('', '')),
+                        *([s.get('dr4', '')] if extra else [])])
     print(f"  {sum(s['id'] in dated for s in kept)} hosts have a published age from asteroseismology or spin (HAges).")
     m = [s for s in kept if s['kind'] == 'M']; f = [watch[s['id']][0] for s in m if s['id'] in watch]
     print(f"  {len(f)} of {len(m)} red dwarf hosts were watched by 2020's surveys. {sum(x < 2 for x in f)} could feel under 2 m/s, {sum(x < 3 for x in f)} under 3.")

@@ -427,6 +427,7 @@ For sending in play: what a message costs, how far it can be read, and how long 
   - Isochrone ages, masses and luminosities for many stars within 50 ly.
   - Matters: luminosity sets each host’s warm zone. Ages are used only for F and G stars, since isochrones barely constrain K and M dwarfs: FLAME puts Epsilon Eridani near 7 billion years.
   - Used: [data/hosts-50ly.csv](data/hosts-50ly.csv).
+  - Gaia DR4, 2026-12-03: kept for the light of the DR4 host list, carried to DR4’s distances. DR4’s ages are used there. See Gaia DR4, FLAME.
 - **[NASA Exoplanet Archive, planetary systems composite](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html)** · Data, fetched October 2026.
   - 227 known planets within 50 ly, with masses, orbits and eccentricities.
   - **Gliese 48 b retracted, checked 2026-12-01.** The archive marked Gl 48 b a false positive planet on November 19, 2026, “based on the withdrawn discovery paper” ([archive news](https://exoplanetarchive.ipac.caltech.edu/docs/exonews_archive.html), read). It had listed it as new on July 30, 2026: 8.1 Earth masses at 0.175 AU round a red dwarf 26.9 ly away, in the warm zone. Now 226 planets within 50 ly, 32 in a warm zone. The archive counts 6,473 confirmed planets in all on 2026-12-01 (its TAP service, queried by the agent).
@@ -651,6 +652,7 @@ Anchors for [the project audit](HOLOS_PROJECT_AUDIT.md).
 - **[Laliotis et al. 2023](https://arxiv.org/abs/2302.10310)** · Published.
   - Delta Pavonis shows an astrometric pull with only a faint trend toward and away, so its companion’s orbit likely faces Sol.
   - Used: v1 leads (“a giant, half seen”), `legacy/v1/home-mocks/leads.py`.
+  - Gaia DR4, 2026-12-03: no orbit and no candidate. See Gaia DR4, The leads.
 - **[Matthews et al. 2024, Epsilon Indi Ab](https://www.nature.com/articles/s41586-024-07837-8)** · Published, Nature.
   - JWST imaged a 275 K super-Jupiter: about 6 Jupiter masses, about 28 AU out, heavier and wider than the star’s sway foretold.
   - *Mass superseded 2026-11-07* by the 2026 paper below: 7.6 ± 0.7 Jupiter masses.
@@ -687,6 +689,7 @@ Anchors for [the project audit](HOLOS_PROJECT_AUDIT.md).
   - The star’s activity cycle is about 12 years (Metcalfe). The velocity signal runs 12 to 15 years.
   - Corrected 2026-10-13: this log said two studies tie the drift to the magnetic cycle. They suspect it. None shows it. A [2025 study](https://www.aanda.org/articles/aa/full_html/2025/06/aa54730-25/aa54730-25.html) also finds a cycle of about 12 years.
   - Used: v1 lead “Beacon”, leads.py.
+  - Gaia DR4, 2026-12-03: a one-year candidate orbit, likely noise by this project’s reading. See Gaia DR4, The leads.
 - **[Llop-Sayson et al., September 2026, Epsilon Eridani b](https://arxiv.org/abs/2609.19131)** · Accepted, AJ. v2, October 6, 2026, arXiv page read 2026-11-07.
   - About 0.91 ± 0.06 Jupiter masses. The imaging interpretation depends on the model.
   - A Roman Coronagraph contrast of 2 × 10⁻⁹ would rule out all cloudy models.
@@ -773,6 +776,7 @@ What Sol’s own instruments have found nearby. For v2 open question 3.
   - Revised to 21.45 days and at least 2.3 ± 0.4 Earth masses, from 5.26 Earths and 24.73 days. In the conservative warm zone, near the cosmic shoreline.
   - Used: not yet.
 - **Tau Ceti, rechecked 2026-11-07** · Search summaries. No 2026 velocity paper settles its planets. NASA’s archive flags e as a false positive, and g, h and f as confirmed but controversial. One unrefereed March 2026 preprint on ResearchGate is not logged. Delta Pavonis and Beta Hydri: nothing new. Gaia DR4 is the next likely update for both.
+  - Gaia DR4, 2026-12-03: nothing for Tau Ceti or Delta Pavonis, a likely spurious one-year orbit for Beta Hydri. See Gaia DR4, The leads.
 - **[The Wow! signal, revised](https://arxiv.org/abs/2508.10657)** · 1977. Archival Ohio SETI data put it above 250 Jy at 1420.726 MHz, from two fields near 19h26m, −27°. Méndez and colleagues propose a hydrogen cloud brightened by a flare ([part I](https://arxiv.org/abs/2408.08513)). Rechecked 2026-11-07: part II is still “to be submitted to ApJ”.
 - **[3I/ATLAS](https://aasnova.org/2026/01/28/monthly-roundup-interstellar-visitor-3i-atlas/)** · An interstellar comet, found July 2025. Its water is rich in deuterium and it may be older than the Sun ([ESO](https://www.eso.org/public/news/eso2608/)). Its push off course fits ordinary outgassing ([preprint](https://arxiv.org/abs/2511.07450)). A radio search found only human interference ([report](https://www.sciencedaily.com/releases/2026/06/260621060309.htm)). That ATA search is published, AJ 172(1):1, June 2026, [doi 10.3847/1538-3881/ae6651](https://doi.org/10.3847/1538-3881/ae6651), search summary. FAST found nothing ([arXiv 2603.19023](https://arxiv.org/abs/2603.19023), search summary. Published, ApJ 1006, 163, July 22, 2026, by arXiv’s record, checked 2026-12-01), and Breakthrough Listen at Green Bank found nothing down to 100 mW ([arXiv 2512.19763](https://arxiv.org/abs/2512.19763), preprint, submitted to RNAAS). Checked 2026-11-07. Two late-October 2026 preprints, abstracts read by the agent 2026-12-01: its push off course holds far from the Sun, and water, a more volatile ice or a very volatile one all fit it ([Królikowska et al., arXiv 2610.38485](https://arxiv.org/abs/2610.38485), accepted by A&A). Its dust is almost all glassy silicate, crystals under 5.3%, so it was barely heated ([Thomas, Kelley et al., arXiv 2610.37540](https://arxiv.org/abs/2610.37540), submitted to ApJL).
 - **Gliese 12 b** · 39.7 ly. Published: [Kuzuhara et al. 2024](https://arxiv.org/abs/2405.14708), ApJL 967, L21, and [Turner et al. 2025](https://arxiv.org/abs/2506.20564). Abstracts read 2026-10-12.
@@ -1619,11 +1623,14 @@ Gathered 2026-10-26 for a late game: a black hole in the outer Solar System, the
   - More than 10⁸ lone holes in the Galaxy, about 35,000 within 815 ly. SKA surveys may see them as faint, fast radio sources.
 - **[El-Badry et al. 2023, Gaia BH1](https://arxiv.org/abs/2209.06833)** · Published, MNRAS.
   - 9.62 ± 0.18 Suns at 1,560 ly, with a Sun-like star on a 185.6-day orbit, 1.40 AU out on average, eccentricity 0.45. Dormant.
+  - *Distance superseded 2026-12-03* by Gaia DR4’s orbit, 1,584 ± 9 ly. DR4’s mass, 8.69 Suns, is logged beside this one, not over it. See Gaia DR4, Black holes.
   - Used: the lead page draws its star going round it, to scale against Earth’s orbit.
   - Matters: the nearest known hole, 15 times past the game’s region. *Ours,* 15,600 Years at a tenth of light speed, its first word home at Year 17,160 after launch.
 - **[El-Badry et al. 2023, Gaia BH2](https://arxiv.org/abs/2302.07880)** · Published, MNRAS. 8.9 Suns at 3,800 ly, beside a red giant, dark in X-rays and radio.
+  - *Distance superseded 2026-12-03* by Gaia DR4, 4,140 ± 36 ly.
 - **[Gaia Collaboration, Panuzzo et al. 2024, Gaia BH3](https://arxiv.org/abs/2404.10486)** · Published, A&A Letters.
   - 32.7 ± 0.8 Suns at about 1,920 ly, the Milky Way’s heaviest known stellar hole. Dormant.
+  - *Distance superseded 2026-12-03* by Gaia DR4, 1,955 ± 14 ly. DR4’s mass, 31.1 Suns, is logged beside this one.
   - Not used: left out of Scan’s leads, 2026-10-27, since BH1 already gives the intro a far hole.
 - **Gaia BH1, BH2 and BH3, rechecked 2026-11-07** · No new masses or distances, and no nearer hole announced. An [MPA highlight, August 2026](https://www.mpa-garching.mpg.de/1151939/hl202608), proposes a mass-transfer route to how they formed. Preliminary, search summary.
 - **Claims that failed.** HR 6819, announced in 2020 at 1,100 ly, proved to be two stars in 2022 (news summaries). The Unicorn and the Giraffe proved to be stripped giants ([El-Badry et al. 2022](https://arxiv.org/abs/2203.06348)).
@@ -1633,6 +1640,7 @@ Gathered 2026-10-26 for a late game: a black hole in the outer Solar System, the
   - Matters: a lone hole is found by what it does to starlight behind it, never its own.
 - Gaia DR4 is due 2 December 2026, with about 30 hole binaries predicted ([arXiv 2502.03527](https://arxiv.org/abs/2502.03527), search summary). Recheck then.
   - Rechecked 2026-11-07: the date holds on ESA’s pages. Nagarajan’s forecast is still a preprint.
+  - Arrived 2026-12-02 with 126 candidates, 26 named. See Gaia DR4, Black holes.
 
 ### A black hole as Planet Nine
 
@@ -3513,11 +3521,80 @@ Four agents searched results since 2026-11-07, each told to give a link and say 
 - **Planetary defense** · NEO Surveyor still no earlier than September 2027. RAMSES launches April 2028. No rock with a Torino rating above zero. Search summaries.
 - **Firefly’s [Blue Ghost Mission 2](https://fireflyspace.com/blue-ghost-mission-2)**, carrying LuSEE-Night · no earlier than 2027, page read by the agent. **AstroForge** · its own page now says DeepSpace-2 launches in 2027 ([AstroForge](https://www.astroforge.com/payload), read by the agent). **Chang’e-7** slipped to 2027, search summary.
 
+## Gaia DR4, December 2026
+
+Gaia DR4 came out on December 2, 2026. Read 2026-12-03, one day old, from [ESA’s DR4 pages](https://www.cosmos.esa.int/web/gaia/dr4), its [known issues](https://www.cosmos.esa.int/web/gaia/dr4-known-issues), and the [ESA Gaia archive](https://gea.esac.esa.int/archive/). Every query is in [data/neighborhood-sources/esa-dr4-adql.txt](data/neighborhood-sources/esa-dr4-adql.txt), the results in [data/neighborhood-sources/dr4/](data/neighborhood-sources/dr4/). No DR4 paper was read. Numbers marked *ours* are this project’s arithmetic.
+
+- **[Gaia DR4, the release](https://www.cosmos.esa.int/web/gaia/dr4)** · Data, ESA Gaia archive, schema `gaiadr4`. ESA says the content is “pending one final update”.
+  - 66 months of data. gaia_source holds about 2 billion sources, the best measured of 2.8 billion. Positions are at J2017.5. A star’s values now come from whichever pipeline fits it best, a binary’s from its orbit.
+  - The tables used here. gaia_source, the main one. ap_xp and ap_rvs, with FLAME’s ages and luminosities. nss_two_body_orbit, nss_acceleration_astro, nss_multiple_orbits and nss_masses, the binaries and their orbits, each with a `_supp` table for bright stars. gaia_exoplanet_candidates, 9,595 rows. bh_two_body_orbit, 126 black hole candidates. nearest_stars_dynamics, accelerations for the stars within 10 pc. bright_source_astrometry, 49 of the 51 brightest stars. dr3_neighbourhood, which ties DR3 sources to DR4.
+  - Known issues on release day that touch us. About 3 million binaries lost their parallax and motion in gaia_source, and the NSS tables still hold them. That also spoiled the DR3 to DR4 match for fast movers. ESA guessed under 20 sources, 40 Eridani B among them. 118,920 pairs of duplicate sources under 120 mas apart. Wrong astrophysical parameters for 71,213 sources. NSS bright-star solutions published late, in the `_supp` tables.
+  - Matters: the census, the host list, the leads and the far black holes all draw on Gaia.
+
+- **The census, rebuilt on DR4, 2026-12-03** · This project’s build. [calcs/fetch_dr4.py](calcs/fetch_dr4.py), [calcs/census_dr4.py](calcs/census_dr4.py).
+  - DR4 has no nearby-star catalog yet, and its gaia_source is not clean this close. Within 50 ly it holds about 113,000 sources with a parallax at 10 sigma, where the GCNS has 1,152 objects. Nearly all are faint, badly fit, or barely move, as no star that close does. A parallax cut alone is not a census.
+  - So the census is built from identity. Each GCNS object is followed to DR4 through dr3_neighbourhood. 9,032 take DR4’s astrometry outright. 357 more are matches the table missed, taken when the magnitudes agree within 0.3 and the positions within 1 arcsecond, or 3 when DR4 lost the star’s motion. 341 parallaxes come from the NSS tables, six of them, where ESA’s own fix reads two. 218 keep the GCNS’s values, since DR4 gives them no usable parallax. 353 move past 100 ly.
+  - A DR4 source no GCNS object matches joins only if its parallax is at 10 sigma, it crosses the sky at 5 km/s or more, its fit is clean or it has an orbit, and it is not a source-environment detection. 60 join within 100 ly, 7 within 50. All 7 within 50 ly are real stars the GCNS lacked: Gliese 54, Gliese 508 A, Gliese 569 B, Gliese 688, GJ 3125, Gliese 913, and Alderamin. Most are binaries DR4 now solves.
+  - Epochs. DR4 positions move back from J2017.5 to J2016.0 along DR4’s own motion, the GCNS’s epoch. The Hipparcos stars stay at J2000.0.
+  - Within 100 ly, 9,310 objects, where the GCNS has 9,281. Within 50 ly, 1,154 Gaia objects, where the GCNS has 1,151. With the Hipparcos stars, 1,160 objects in 1,022 bound systems, where DR3 gave 1,157 in 1,020, by calcs/hosts.py’s bound-pair test.
+  - Distances within 50 ly barely move. The median change is 0.05%. 39 hosts move over 1% and 7 over 5%. Each of the 7 is a red dwarf with a poor fit, a RUWE over 5 in DR3, as an unseen companion gives. GJ 3421 moves most, from 29.4 to 33.1 ly.
+  - The Hipparcos supplement holds. Alpha Centauri A has no DR4 source and is not among the bright-star solutions. DR4’s source for Alpha Centauri B has a parallax of −2.3 ± 4 mas, so Hipparcos stays for both, and for Muphrid. HD 10307 still has a poor DR4 fit, RUWE 13, so Hipparcos’s distance stays.
+  - The bright-star table gives Vega 130.01 ± 0.67 mas, 25.09 ly. Sirius, Procyon, Altair, Arcturus, Pollux, Capella, Castor and Fomalhaut get positions only.
+  - Used: .cache/gcns-100ly-dr4.csv and data/neighborhood-sources/dr4/census-100ly.csv. The atlas’s 326 ly sky and its 100 ly census are not rebuilt. The same identity method would serve, with the GCNS’s 331,312 objects.
+
+- **The hosts, rebuilt on DR4, 2026-12-03** · This project’s build, [data/hosts-50ly-dr4.csv](data/hosts-50ly-dr4.csv). The DR3 list, data/hosts-50ly.csv, stays as it was, and every world in the game’s pool keeps being drawn from it. A new catalog binds only games drawn from it.
+  - 883 stars could host a neighbor, F 18, G 43, K 102 and M 720, about 226 G-star equivalents. DR3 gave 881, F 16, G 49, K 101 and M 715, about 229.
+  - 9 join. Seven red dwarfs are new to the census or moved inside 50 ly. Gliese 54 and Gliese 508 B are binaries the GCNS lacked.
+  - 7 leave. Four red dwarfs and Gliese 288 A move just past 50 ly, by under 1.2 ly. Deneb Algedi and Beta Trianguli Australis leave by their spectral types, A5m and F1, see below. 16 Psi Capricorni, F4, leaves since DR4 finds it bluer.
+  - Kinds. DR4’s colours run about 0.023 mag bluer than DR3’s for stars of G 2 to 6. Five late-F stars cross into F, so their weight halves: Zeta Tucanae, Gamma Leporis, Beta Comae Berenices, Iota Persei and 10 Tauri. Their spectral types, F6 to F9.5, agree with DR4. Gliese 400 A crosses from M to K, at BP−RP 1.80 where the line is 1.84.
+  - Ages. No star changes status by its FLAME age. The only age drop that differs is Gliese 569 B, new in DR4, a companion of the young GJ 569 A.
+  - Red dwarf floors. CDS’s file service was down on 2026-12-03, so the velocity surveys could not be fetched again. Each red dwarf keeps the floor DR3’s build found, matched by DR3 ID. The 9 new red dwarfs have none, so they read as unwatched, which may be wrong. Refetch when CDS is back.
+  - Used: data/hosts-50ly-dr4.csv. Not the game’s worlds, which the owner decides.
+
+- **Gaia’s colours saturate for the brightest stars, 2026-12-03** · This project’s reading.
+  - DR4 gives Beta Hydri, a G2 subgiant, BP−RP 1.005, and Alderamin, an A7 star, 0.663. By colour Alderamin would be a host.
+  - So brighter than G 3, the DR4 build takes a star’s kind from its spectral type, as it does for the Hipparcos stars.
+  - Run on DR3 the same rule drops Deneb Algedi, A5m, and Beta Trianguli Australis, F1, two hosts DR3’s colours let in. Earlier than F5 weighs nothing by this project’s rule. The DR3 list keeps them, since games were drawn from it. **For the owner.**
+  - Used: calcs/hosts.py, DR4 only.
+
+- **FLAME in DR4, 2026-12-03** · Data, gaiadr4.ap_xp and ap_rvs.
+  - For F and G hosts, DR4’s luminosities agree with DR3’s, a median ratio of 0.98. For K and M dwarfs they do not. 46 of 100 K hosts and 408 of 709 M hosts differ by over 10%. Some K dwarfs land near 0.8 Suns. 61 Cygni B gets 0.63 Suns from its XP spectrum and 0.86 from its RVS spectrum, where DR3 gave 0.094 and the star is about 0.09. ESA lists no issue for it yet.
+  - Two readings. **DR3’s light, carried to DR4’s distance**, which the DR4 build uses, since FLAME’s light scales with distance squared. **Or DR4’s own**, which would move the warm zones of about half the K and M hosts. **For the owner.**
+  - DR4’s ages are used for F and G stars. They move a lot, Achird from 10.0 to 7.5 billion years and HD 10307 from 9.7 to 5.0, as isochrone ages for dwarfs do. None crosses a billion years, so no host changes.
+  - *Supersedes in part* Gaia DR3 FLAME, under Other worlds’ starting points, for the DR4 list only.
+
+- **Planet and companion candidates within 50 ly, 2026-12-03** · Data, gaiadr4.gaia_exoplanet_candidates with its orbit and mass tables. All are candidates. None is confirmed by DR4 alone.
+  - 31 candidates lie within 50 ly. DR4 tags six as known systems, GJ 876, GJ 849, GJ 317, Upsilon Andromedae, 47 Ursae Majoris and GJ 9066. For GJ 876, 61 days, and Upsilon Andromedae, 1,247 days, its periods match the published planets, a check that it works. For GJ 849 it finds 1,388 days, unlike the published planet. One, L 88-59, ESA marks spurious. Gliese 569 B is the known brown dwarf pair, its orbit of about 2.4 years found again, at 865 days.
+  - **BL Ceti, GJ 65 A, 8.8 ly.** The nearest new candidate. A jerk fit with a period of 1,300 to 1,800 days, and a mass of 0.09 to 0.17 Jupiters, about 42 Earths. BL Ceti orbits UV Ceti 2 arcseconds away every 26 years, and DR4’s straight-line fit to it is very poor. A candidate, and a hard one.
+  - **van Maanen’s Star, 14.1 ly**, a white dwarf. A jerk fit with a 6.2-day period and a mass anywhere from 0.01 to 0.86 Suns. Unconstrained.
+  - **Stein 2051 B, 18 ly**, a white dwarf. A 2,011-day orbit DR4 calls poorly constrained, significance 4.6.
+  - **LP 368-128, 20.7 ly**, a red dwarf. A 1,985-day orbit, eccentricity 0.62, significance 3.4.
+  - The other 23, from 28.7 to 49.6 ly, are the known systems above, L 88-59, Gliese 569 B, HD 101581’s transiting planets found again, a white dwarf, and 15 red and brown dwarfs whose masses mostly span planet to star. All are in data/neighborhood-sources/dr4/exoplanet-candidates-50ly.csv, their orbits in candidates-50ly/.
+  - Matters: Earth’s leads list worlds Earth has felt or seen. These join only when a second method confirms one.
+
+- **The leads in DR4, 2026-12-03** · Data, gaiadr4.nearest_stars_dynamics and the candidate tables. Each star is fit three ways, steady motion, a steady pull, and a changing pull. The proper motion anomaly compares Gaia’s motion with the long Hipparcos to Gaia one.
+  - **Alpha Centauri A and B.** Not in the bright-star table, and no usable DR4 parallax. No orbit and no candidate. Nothing on S1.
+  - **Proxima Centauri, 4.2464 ly.** A pull of 0.12 ± 0.03 m/s a year at 3.8 sigma, and no anomaly past 2 sigma. No candidate. Nothing new for its worlds.
+  - **Epsilon Eridani, 10.47 ly.** A pull at 14 to 19 sigma and an anomaly of 0.673 ± 0.007 mas a year, about 100 sigma. That is the known giant, Epsilon Eridani b, seen by Gaia alone. No new candidate.
+  - **Epsilon Indi A, 11.87 ly.** A pull of 2.76 ± 0.03 m/s a year, 106 sigma, and an anomaly of 2.10 mas a year. That is the known giant, Ab. DR4 lists it as candidate Gaia-ASOI-08182 and puts it at 0.021 to 0.039 Suns, 22 to 41 Jupiters. JWST’s fit gives 7.6 ± 0.7. DR4’s is a pull alone, over 5.5 years of a 170-year orbit, so it cannot fix a mass. *Ours,* the JWST mass stands.
+  - **Tau Ceti, 11.91 ly.** No candidate. Its pull is 2.2 sigma, too weak to count. Its anomaly depends on the fit, 0.001 ± 0.008 mas a year with steady motion and 0.093 ± 0.008 with a pull, and its fit is poor, as for many bright stars. Nothing settles the 2017 signals, which are far below what Gaia can feel.
+  - **Delta Pavonis, 19.92 ly.** No orbit and no candidate. Its pull is under 3 sigma. Its anomaly is 0 with steady motion and 0.024 to 0.027 ± 0.006 mas a year with a pull, 4 sigma. Laliotis et al. 2023’s astrometric pull is not found again as an orbit. The companion, if any, stays unseen.
+  - **Beta Hydri, 24.40 ly.** DR4 lists a candidate, Gaia-ASOI-07705, as a likely low-mass companion. Its orbit has a period of 379 ± 6 days, held circular, a wobble of 1.15 ± 0.31 mas, a tilt of 35 ± 14°, and significance 3.7. It is in the paper’s strict sample, not its gold one. Its mass runs from 0.005 to 1.4 Suns.
+    - Two readings. **A companion.** *Ours,* at 7.5 pc that wobble means about 9 Jupiters at 1.06 AU. **Or noise.** Its period sits within 4% of a year, where Gaia’s own yearly parallax swing and scanning can imitate an orbit. The star is G 2.7, where fits are poor, with a reduced chi-square of 626 before jitter. And *ours,* a 9-Jupiter companion at a 35° tilt would swing the star by about 140 m/s each year. Decades of velocities, by Endl, Zechmeister and others, show only a slow drift of a few m/s. This project reads it as likely noise. **For the owner.**
+  - Earth’s leads in the game don’t change. Its distances, 4.24, 10.7, 11.9, 12.3, 19.7 ly and the rest, hold to the shown digit.
+
+- **Black holes in DR4, 2026-12-03** · Data, gaiadr4.bh_two_body_orbit, 126 candidates, 26 named. None lies within the game’s region.
+  - Gaia BH1. DR4’s orbit puts it at 1,584 ± 9 ly, where El-Badry et al. 2023 had 1,560 from DR3, and 8.69 Suns, 8.49 to 8.89, where they had 9.62 ± 0.18 with velocities. Gaia BH2 at 4,140 ± 36 ly, from 3,800, and 8.89 Suns. Gaia BH3 at 1,955 ± 14 ly, from about 1,926, and 31.1 Suns, from 32.7 ± 0.8.
+  - Two named candidates lie nearer than BH1, both at ESA’s highest confidence level. **Gaia-BH21**, 657 ± 15 ly, about 10.2 Suns on a 173-day orbit, whose visible star ESA notes is a white dwarf. **Gaia-BH26**, 979 ± 4 ly, about 8.1 Suns on a 1,984-day orbit. Neither has a paper or velocities of its own yet. Two unnamed ones nearer still, at 490 and 497 ly, ESA itself refutes, for a bad bootstrap.
+  - Two readings for the game. **BH1 stays “the nearest black hole we know”**, since BH21 and BH26 are a day old and a near hole needs an orbit and spectra first, as HR 6819 taught. **Or BH21 becomes the nearest**, at 657 ly. The game keeps BH1 for now. **For the owner.**
+  - Distances used, since they are Gaia’s own measure. game/lib/game/leads.ts, BH1 at 1,584 ly. game/lib/game/landmarks.ts, BH3 at 1,960 and BH2 at 4,140. game/components/reach-scale.tsx. The masses stay the papers’ until the owner picks.
+
 ## Watch list
 
 Results the design is waiting on, in date order. Check each when its date comes. Rewritten 2026-12-01 from that day’s sweep. Resolved since 2026-11-07: Hera’s first close images, which show the crater but no mass. Rubin’s Prompt Products Database, out November 30. Biomemory’s first DNA storage, launched October 15. SPHEREx’s all-sky map in 102 colours, out November 12.
 
 - **[Gaia DR4](https://www.cosmos.esa.int/web/gaia/dr4)** · December 2, 2026, 12:00 CET. 66 months of data, epoch astrometry, more than 60 papers, the first large set of planets found by astrometry, and about 30 black hole pairs predicted. Rebuild the census after release and validation, per v1’s migration notes, and recheck the host list, the leads, the FLAME ages, Delta Pavonis and Beta Hydri. It may tighten Andromeda’s proper motion, which decides Andromeda’s card. Prepare with [Yahalomi et al. 2026, “Preparing for the Gaia DR4 Epochalypse”](https://arxiv.org/abs/2611.06915), read 2026-11-07.
+  - Arrived 2026-12-02. Read and used 2026-12-03, see Gaia DR4, December 2026. Still to do: the atlas’s sky, the red dwarf floors when CDS is back, ESA’s final update, and the DR4 papers.
 - **The HWO budget** · a stopgap ends December 11, 2026, and another into early 2027 is likely. The Senate gives $300M, the House $150M.
 - **Rubin’s DP2 images** · December 15, 2026. Prompt images January to March 2027. **DR1** July to November 2028. Tests Planet 9 and the Kuiper Belt’s tilt.
 - **Hera’s closer look** · about 13 km from the pair in December 2026. Juventas and Milani go down in January 2027. Dimorphos’s mass and the final DART push factor follow in early to mid 2027, with close operations through June 2027. Replaces 3.6, range 2.2 to 4.9.

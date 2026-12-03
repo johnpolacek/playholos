@@ -852,7 +852,7 @@ export function mountDrift(parent: HTMLElement, { still, ...first }: Show & { st
       const P = lookedAt();
       if (P) {
         // Whichever side is nearer, about 9° above the plane, near enough that the path fills the view. A far landmark,
-        // as Gaia BH1 at 1,560 ly, pulls the view back until its whole path and Sol show, to scale. 2026-10-27.
+        // as Gaia BH1 at 1,584 ly, pulls the view back until its whole path and Sol show, to scale. 2026-10-27.
         const turns = [pilot.facing(-P.z, P.x), pilot.facing(P.z, -P.x)].map((a) => wrap(a - az));
         az += (Math.abs(turns[0]) < Math.abs(turns[1]) ? turns[0] : turns[1]) * k;
         // Out to a warm glow tens of thousands of ly off, too: capped near 2,000 ly until 2026-10-30, it never showed.

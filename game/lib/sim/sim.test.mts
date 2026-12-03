@@ -1037,7 +1037,7 @@ test("a flyby probe our Ship Beam throws flies as calcs/speeds.py has it: over a
   assert.ok(flybyBeta(30000) < catalog.probe.speed && flybyBeta(10000) === catalog.probe.speed);
   // Dust wears a sail of a few grams away past calcs/speeds.py's SAIL_REACH: beyond Tau Ceti, short of 20 ly. 2026-11-13.
   assert.equal(SAIL_REACH, catalog.speeds.sailReach);
-  assert.ok(sailArrives(11.9) && !sailArrives(20) && !sailArrives(1560));
+  assert.ok(sailArrives(11.9) && !sailArrives(20) && !sailArrives(1584));
   // The beam's most near us, and its shield's most far off. On its drive, a tenth, with its burn's 10 Years.
   assert.ok(flybyBeta(4.25, true) === catalog.speeds.probe.beam && catalog.speeds.probe.beam > 0.36 && catalog.speeds.probe.beam < 0.375);
   assert.ok(flybyBeta(2700, true) < flybyBeta(1000, true) && flybyBeta(1000, true) < catalog.speeds.probe.beam);

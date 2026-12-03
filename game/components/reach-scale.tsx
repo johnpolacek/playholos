@@ -11,7 +11,7 @@ import { gsap, prefersReducedMotion } from "@/lib/motion";
 // through them, and plays on by itself. The times are light's, a sail's and a flyby probe's, 2026-11-13. Past 16 ly
 // dust wears a sail away, and past about 12,500 ly it holds a probe under a tenth of light speed.
 //
-// Distances: Proxima from the sky file, Gaia BH1 from El-Badry et al. 2023, the center from GRAVITY 2022 (8.28 kpc),
+// Distances: Proxima from the sky file, Gaia BH1 from Gaia DR4's orbit (1,584 ly, 2026-12-03; El-Badry et al. 2023 had 1,560), the center from GRAVITY 2022 (8.28 kpc),
 // Andromeda from the atlas's Local Volume Database (776 kpc). The craft's Years are speeds.ts's.
 
 /** Each place, where it is in the sky (right ascension in hours, declination in degrees) and what it is. */
@@ -28,8 +28,8 @@ const PLACES = [
     id: "Gaia BH1",
     name: "Gaia BH1",
     kind: "The nearest black hole we know",
-    ly: 1560,
-    far: "1,560 ly",
+    ly: 1584,
+    far: "1,584 ly",
     at: [17.478083, -0.58098] as const,
     line: "Ten Suns of mass, dark, with a star like ours going round it every six months.",
   },

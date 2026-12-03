@@ -146,7 +146,7 @@ Settled 2026-10-28, one step at a time. The premise itself, how many minds exist
   - Replaces the 536 stars within about 50 ly in game/lib/game/sky.json.
   - Set aside: a real catalog to 100 ly only, about 12,000 stars, and a seeded Galaxy everywhere.
 - **Known landmarks sit at their real places.** Settled 2026-10-29. The seed fills in around them.
-  - *Examples:* the Pleiades at 444 ly, the Orion Nebula at 1,344 ly, Gaia BH1 at 1,560 ly, the nearest known black hole, and the Galaxy’s central black hole at about 26,700 ly.
+  - *Examples:* the Pleiades at 444 ly, the Orion Nebula at 1,344 ly, Gaia BH1 at 1,584 ly (Gaia DR4, 2026-12-03, where DR3 gave 1,560), the nearest confirmed black hole, and the Galaxy’s central black hole at about 26,700 ly.
   - *First nine, 2026-10-29:* the Hyades, the Pleiades, the Beehive, the Orion Nebula, Gaia BH2 and BH3, the Crab Nebula, 47 Tucanae and Omega Centauri. A tap names each on Reach’s map. Gaia BH1 was already a destination.
   - *Later, the full catalogs:* Gaia’s open clusters (Cantat-Gaudin 2020) and all of the Galaxy’s globular clusters (Harris).
 - **How Earth finds minds, way 1: a peer’s warm flash.** Settled 2026-10-29. A new build, an all-sky mid-infrared watch, repeats every few Years and catches any flash above its depth while it runs.
@@ -1690,7 +1690,7 @@ Settled 2026-10-26. Numbers from `python3 calcs/holes.py`. Sources in [HOLOS_RES
 - **A hole found is a lead and a destination.** Scan draws it crossing a field of stars, each pushed out from it. A sentinel can go there and stay. Its first word home gives the spin, the clock on the innermost stable orbit, and what matter fed to it would give back as light.
 - **Every game has one to find.** The Star Mapper, done, finds its first within 16.7 Years in every seeded game, 1.4 in the middle one. A test holds it.
 - **The map marks each,** placed at run time where the sky file has no star, 2026-10-26.
-- **The region stays 100 ly, with far landmarks,** settled 2026-10-26. Gaia BH1, 1,560 ly, 9.6 Suns, and Gaia BH3, 1,926 ly, 32.7 Suns, are leads Earth knows at Year 0, marked on the map, and destinations. A sentinel to BH1 takes 15,600 Years. The Milky Way’s center was already a sight a tap names.
+- **The region stays 100 ly, with far landmarks,** settled 2026-10-26. Gaia BH1, 1,560 ly, 9.6 Suns, and Gaia BH3, 1,926 ly, 32.7 Suns, are leads Earth knows at Year 0, marked on the map, and destinations. A sentinel to BH1 takes 15,600 Years. Gaia DR4 moved BH1 to 1,584 ly and BH3 to 1,955, 2026-12-03, so the sentinel takes 15,840. Its masses are open, see HOLOS_RESEARCH.md, Black holes. The Milky Way’s center was already a sight a tap names.
   - Set aside: a region past 100 ly. A region reaching BH1 would hold about 4,000 times the volume, with no census of its stars as complete as Gaia’s 100 ly one, and about 76 holes already lie inside 100 ly.
 - **Neighbors go to black holes too,** settled 2026-10-26, in calcs/holes.py’s claim(), on keyed rolls so nothing else moves.
   - *Who:* inward Minds most, 60%, then by how far a Mind leans Deepen: 40%, 25%, and 15% or 10% for those leaning Expand. Hunters 30%, to watch. Samples, from Smart’s transcension. Each goes for the hole nearest it.

@@ -42,7 +42,7 @@ const LEADS: Art[] = [
   { kind: "orbit", a: 1, e: 0 },
   { kind: "orbit", a: 1.35, e: 0.45 },
   { kind: "reply", windows: WINDOWS },
-  { kind: "dark", mass: 9.6, ly: 1560 },
+  { kind: "dark", mass: 9.6, ly: 1584 },
   { kind: "glow", ly: 30 },
   { kind: "seed", sight: "seas" },
 ];

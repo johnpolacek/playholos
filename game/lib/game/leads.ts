@@ -832,7 +832,9 @@ function lensReading(v: Visit): Reading {
 }
 
 // Gaia BH1's Sun-like star goes round it every 185.6 days, 1.40 AU out on average, e 0.45. El-Badry et al. 2023.
-const FAR: DarkMass[] = [{ name: "Gaia BH1", d: 1560, ra: 262.17124, dec: -0.58098, mass: 9.6, found: -18, by: "Gaia" }];
+// Its distance is Gaia DR4's, 1,584 ± 9 ly from the orbit's parallax, 2026-12-03: El-Badry had 1,560 from DR3. DR4's
+// mass, 8.7 Suns, differs from El-Badry's 9.6, which stays until the owner picks. HOLOS_RESEARCH.md, Black holes.
+const FAR: DarkMass[] = [{ name: "Gaia BH1", d: 1584, ra: 262.17124, dec: -0.58098, mass: 9.6, found: -18, by: "Gaia" }];
 
 /** A black hole we found, as a lead: dark, known only by the star it shifted. Its ring is how far round it stars are
  *  bent. What it could be: a lone hole, almost certainly, since nothing that heavy that shines is there. 2026-10-26. */

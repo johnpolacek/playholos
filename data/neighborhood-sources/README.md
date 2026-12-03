@@ -33,7 +33,7 @@ Gaia data are distributed under **CC BY-NC 3.0 IGO** ([ESA terms](https://www.co
 
 ## Next catalog migration
 
-Reviewed October 1, 2026. Keep these inputs pinned until Gaia DR4 is released and validated. [ESA's planned DR4 specification](https://www.cosmos.esa.int/web/gaia/dr4) includes 66 months of observations, improved multiple-star models and special bright-star astrometry. This is an upcoming data source, not an update already applied to this census.
+Reviewed October 1, 2026. Keep these inputs pinned until Gaia DR4 is released and validated. *DR4 arrived December 2, 2026. Done as below, under Gaia DR4. The DR3 inputs stay pinned for the game.* [ESA's planned DR4 specification](https://www.cosmos.esa.int/web/gaia/dr4) includes 66 months of observations, improved multiple-star models and special bright-star astrometry. This is an upcoming data source, not an update already applied to this census.
 
 Before adopting it:
 
@@ -45,3 +45,29 @@ Before adopting it:
 - Version the rebuilt catalog. Existing cohorts retain their starting catalog. Later discoveries constrain future cohorts.
 
 The [game concept's research baseline](../../HOLOS_GAME_CONCEPT.md#research-baseline-october-1-2026) records the relevant 2026 studies. This atlas census still contains no generated planetary systems.
+
+## Gaia DR4, 2026-12-03
+
+Gaia DR4 came out on December 2, 2026. Its census was fetched the next day from ESA’s Gaia archive, schema `gaiadr4`, by `calcs/fetch_dr4.py`. Every query is in `esa-dr4-adql.txt`. The raw census, about a million rows with a parallax of 30 mas or more at 5 sigma, lives in `.cache/dr4/`. What the build uses is kept in `dr4/`:
+
+- `dr4/census-100ly.csv`: the DR4 census within 100 ly, 9,310 objects, each with its census ID, DR4 and DR3 source IDs, where its values came from, and DR4’s own astrometry at J2017.5.
+- `dr4/dr3-neighbourhood-gcns.csv`: every GCNS object’s DR4 neighbours, from `gaiadr4.dr3_neighbourhood`.
+- `dr4/nss-recovered.csv`: parallaxes for binaries gaia_source lost, from the NSS tables.
+- `dr4/flame-xp-55ly.csv`, `dr4/flame-rvs-55ly.csv`: DR4’s FLAME for the census within 55 ly.
+- `dr4/nearest-stars-dynamics.csv.gz`, `dr4/bright-source-astrometry.csv`, `dr4/bh-two-body-orbit.csv`: three DR4 tables whole.
+- `dr4/exoplanet-candidates-50ly.csv` and `dr4/candidates-50ly/`: the 31 candidates within 50 ly and every orbit and mass row DR4 has for them.
+
+Build: `python3 calcs/fetch_dr4.py`, then `python3 calcs/census_dr4.py`, then `HOLOS_CATALOG=dr4 python3 calcs/hosts.py`, which writes `data/hosts-50ly-dr4.csv`. `python3 calcs/census_dr4.py systems` counts objects and bound systems in both releases.
+
+**Versions.** The DR3 census, the GCNS, and `data/hosts-50ly.csv` stay exactly as they were, and the game’s pool of worlds is drawn from them. DR4 is a second version beside it. A game keeps the catalog it began with. The atlas’s 100 ly and 326 ly skies are not rebuilt yet.
+
+### The migration checklist, as done
+
+- **Identities.** No join on a bare source ID. Each GCNS object is followed through `dr3_neighbourhood`, probable matches only, one to one. 357 matches the table missed are repaired by magnitude and position, most of them binaries whose motion DR4 lost, an issue ESA lists. A DR4 source with no GCNS match joins only under a strict test, and goes by its DR4 ID.
+- **Epochs.** DR4 positions move from J2017.5 back to J2016.0 along DR4’s motion, the GCNS’s epoch. HYG’s Hipparcos stars stay at J2000.0, as before.
+- **The Hipparcos supplement.** Rechecked against DR4’s bright-star table and its binary solutions. Alpha Centauri A has no DR4 source, Alpha Centauri B’s has a negative parallax, and Muphrid has no DR3 match to follow into DR4, so all three stay. DR4’s colours saturate brighter than about G 3, so there a star’s kind comes from its spectral type.
+- **Objects and systems.** Within 50 ly, 1,160 objects in 1,022 bound systems, where DR3 gave 1,157 in 1,020.
+- **Distinct records.** DR4’s planet and companion candidates are kept as candidates, in their own files, apart from confirmed planets, which still come from NASA’s archive. Nothing DR4 found is a world in the game.
+- **Versioned.** As above.
+
+Full findings, and the choices left to the owner, are in [HOLOS_RESEARCH.md](../../HOLOS_RESEARCH.md#gaia-dr4-december-2026).
