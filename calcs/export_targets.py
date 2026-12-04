@@ -8,6 +8,7 @@ it), else from the atlas's HYG list by HIP number. Right ascension in hours, dec
 import csv, json
 from pathlib import Path
 from export_worlds import pretty
+import hosts
 
 ROOT = Path(__file__).resolve().parent.parent
 # Bright stars the census leaves out, as too young or too hot to host a neighbor, that a player may still name. Altair
@@ -17,7 +18,7 @@ EXTRA = [('Sirius', 'Gl 244A'), ('Epsilon Eridani', 'Gl 144'), ('Procyon', 'Gl 2
 hyg = json.loads((ROOT / 'data' / 'stars.json').read_text())
 by_gl = {s['gl']: s for s in hyg if s.get('gl')}
 by_hip = {f"HIP {s['hip']}": s for s in hyg if s.get('hip')}
-census = {r['GaiaEDR3']: (float(r['RA_ICRS']) / 15, float(r['DE_ICRS'])) for r in csv.DictReader(open(ROOT / '.cache' / 'gcns-100ly.csv'))}
+census = {r['GaiaEDR3']: (float(r['RA_ICRS']) / 15, float(r['DE_ICRS'])) for r in csv.DictReader(open(hosts.CACHE / hosts.FILES['census']))}
 
 def place(id):
     if id in census: return census[id]
@@ -25,7 +26,7 @@ def place(id):
     return (s['ra'], s['dec']) if s else None
 
 out, seen, missing = [], set(), []
-for r in csv.DictReader(open(ROOT / 'data' / 'hosts-50ly.csv')):
+for r in csv.DictReader(hosts.HOSTS.open()):
     name, at = pretty(r['name']), place(r['id'])
     if name in seen: continue
     if not at: missing.append(name); continue

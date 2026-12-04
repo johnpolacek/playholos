@@ -181,7 +181,7 @@ function Dark({ mass, ly }: { mass: number; ly: number }) {
   );
 }
 
-// A black hole with a star round it, from above, as Gaia BH1 is: the hole dark at one focus, its ring faint, and the
+// A black hole with a star round it, from above, as Gaia BH1 and BH21 are: the hole dark at one focus, its ring faint, and the
 // star going round as Kepler has it, quick near the hole and slow far out. Earth's orbit for scale. Gaia found it by
 // the star's swing on the sky. Ours, 2026-10-27.
 function Pair({ mass, ly, a, e, days }: { mass: number; ly: number; a: number; e: number; days: number }) {

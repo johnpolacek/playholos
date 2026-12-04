@@ -831,10 +831,11 @@ function lensReading(v: Visit): Reading {
   };
 }
 
-// Gaia BH1's Sun-like star goes round it every 185.6 days, 1.40 AU out on average, e 0.45. El-Badry et al. 2023.
-// Its distance is Gaia DR4's, 1,584 ± 9 ly from the orbit's parallax, 2026-12-03: El-Badry had 1,560 from DR3. DR4's
-// mass, 8.7 Suns, differs from El-Badry's 9.6, which stays until the owner picks. HOLOS_RESEARCH.md, Black holes.
-const FAR: DarkMass[] = [{ name: "Gaia BH1", d: 1584, ra: 262.17124, dec: -0.58098, mass: 9.6, found: -18, by: "Gaia" }];
+// The nearest black hole we name: Gaia BH21, from Gaia DR4's orbit, 2026-12-03, the designer's pick. 657 ± 15 ly, 10.2
+// Suns (9.5 to 11.0), and a white dwarf of 0.37 Suns round it every 172.8 days, e 0.03. About 1.3 AU apart, ours, by
+// Kepler from the period and the masses. Gaia alone has seen it, a day old, so if velocities refute it, Gaia BH1 comes
+// back here. BH1 is a far landmark now, lib/game/landmarks.ts. HOLOS_RESEARCH.md, Black holes in DR4.
+const FAR: DarkMass[] = [{ name: "Gaia BH21", d: 657, ra: 32.14816, dec: -37.37585, mass: 10.2, found: -14, by: "Gaia" }];
 
 /** A black hole we found, as a lead: dark, known only by the star it shifted. Its ring is how far round it stars are
  *  bent. What it could be: a lone hole, almost certainly, since nothing that heavy that shines is there. 2026-10-26. */
@@ -856,7 +857,7 @@ function darkLead(h: DarkMass, far = false): Lead {
       ["Its ring", `${Math.round(ring)} thousandths of an arcsecond`],
       ["Its spin", "Unknown"],
       ["Found by", h.found < 0 ? `Gaia, ${YEAR_0 + h.found}` : `Our Star Mapper, Year ${Math.floor(h.found * 10) / 10}`],
-      ...(far ? [["Beside it", "A Sun-like star, round it every 186 days"] as [string, string]] : []),
+      ...(far ? [["Beside it", "A white dwarf, round it every 173 days"] as [string, string]] : []),
       // What a hole is worth, and what using it costs, 2026-10-26. Kerr numbers and the X-ray sky's limits, from
       // HOLOS_RESEARCH.md's "Black holes".
       ["What it offers", "A furnace: rock fed to it gives back 6% to about 30% of its mass as light. Fusion gives under 1%. A place to put some heat, up to about half of it at top spin. A clock up to 10 times slow, close in"],
@@ -884,7 +885,7 @@ function darkLead(h: DarkMass, far = false): Lead {
       { name: "Fusion Drive", how: "Carries the sentinel there, and slows it at the hole." },
       { name: "Deuterium Works", how: "Fuels the sentinel." },
     ],
-    art: far ? { kind: "pair", mass: h.mass, ly: h.d, a: 1.4, e: 0.45, days: 186 } : { kind: "dark", mass: h.mass, ly: h.d },
+    art: far ? { kind: "pair", mass: h.mass, ly: h.d, a: 1.3, e: 0.03, days: 173 } : { kind: "dark", mass: h.mass, ly: h.d },
   };
 }
 

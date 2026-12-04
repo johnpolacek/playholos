@@ -43,7 +43,7 @@ def star_mass(lum):
     return lum ** 0.25                          # main sequence, roughly
 
 def load_hosts():
-    rows = list(csv.DictReader((ROOT / 'data' / 'hosts-50ly.csv').open()))
+    rows = list(csv.DictReader(hosts.HOSTS.open()))
     star_list = hosts.stars(); hosts.name_from_hyg(star_list)
     pairs = hosts.companions(star_list)
     known = hosts.planets()

@@ -1,4 +1,4 @@
-// Places for leads the sky file lacks, set at run time: black holes found in play, and far landmarks such as Gaia BH1.
+// Places for leads the sky file lacks, set at run time: black holes found in play, and far landmarks such as Gaia BH21.
 // The map reads them where it reads lib/game/leads.json. Right ascension in hours, declination in degrees, distance in
 // light-years, as leads.json has them. 2026-10-26.
 const placed = new Map<string, [ra: number, dec: number, ly: number]>();

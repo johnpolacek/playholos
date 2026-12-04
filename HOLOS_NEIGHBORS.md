@@ -29,7 +29,7 @@ Still by hand: the people, the timeline against the star's age, the dials' cause
 
 | Field | What it holds | Check |
 | --- | --- | --- |
-| Host star | *Seeded*, drawn by weight from [data/hosts-50ly.csv](data/hosts-50ly.csv). A neighbor may list stars it can't live at, such as ones too dim for its people. | The star is on the list. |
+| Host star | *Seeded*, drawn by weight from [data/hosts-50ly-dr4.csv](data/hosts-50ly-dr4.csv), Gaia DR4 since 2026-12-03. A neighbor may list stars it can't live at, such as ones too dim for its people. | The star is on the list. |
 | Distance and light-time | From the star. Light-time in Years and real time, at 5 real minutes a Year. | Computed. |
 | Earth seen from there | Whether the star sits in Earth's transit zone, whether an Earth knock was aimed at it, and when that knock arrived. | From [calcs/knocks.py](calcs/knocks.py) and Kaltenegger and Faherty 2021. |
 

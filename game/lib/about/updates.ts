@@ -132,10 +132,10 @@ export const ROUNDS: Round[] = [
     changed: [
       {
         what: "Gaia DR4 is out. We rebuilt our census of the stars within 100 light-years from it.",
-        game: "A new list of host stars sits beside the old one. Each game keeps the stars it began with.",
+        game: "Our neighbors are now drawn from the new list. The old one is kept as a record.",
       },
       {
-        what: "Within 50 light-years, 883 stars could host a neighbor, where the old list had 881. Nine came in and seven left, most of them near the edge.",
+        what: "Within 50 light-years, 882 stars could host a neighbor, where the old list had 881. Nine came in and eight left, most of them near the edge.",
       },
       {
         what: "Five Sun-like stars proved a little hotter than we thought, so each counts half as a host.",
@@ -148,7 +148,7 @@ export const ROUNDS: Round[] = [
       },
       {
         what: "Gaia BH1 is 1,584 light-years away, not 1,560. Two new black hole candidates lie nearer, the closest at 657.",
-        game: "BH1, BH2 and BH3 now sit at Gaia’s new distances. BH1 stays the nearest we name until the new ones are confirmed.",
+        game: "BH21 is now the nearest black hole we name. BH1, BH2 and BH3 sit on the map at Gaia’s new distances.",
       },
       {
         what: "Gaia’s new brightness for cool stars disagrees with the old by a lot. We keep the old for now.",
@@ -161,7 +161,7 @@ export const ROUNDS: Round[] = [
     changed: [
       {
         what: "Gliese 48 b is not a planet after all. Its discovery paper was withdrawn.",
-        game: "It is gone from our map of known worlds. 226 remain within 50 light-years.",
+        game: "It is gone from our map of known worlds. Its star may now hold an unseen warm world. 226 remain within 50 light-years.",
       },
       {
         what: "Hera saw the crater DART left, as wide as Dimorphos itself. The moonlet now tumbles.",
@@ -169,7 +169,7 @@ export const ROUNDS: Round[] = [
       },
       {
         what: "The world’s AI chips grew 2.6 times last year, down from 3.5 the year before.",
-        game: "The design said 3.4. Our fab lines’ 2.25 times a Year still sits under it.",
+        game: "The design said 3.4. Our pace is set by power, not by today’s rush, so it holds.",
       },
       {
         what: "LTT 1445 A b, a rocky world 22 light-years away, is bare rock with no real air.",
@@ -179,7 +179,7 @@ export const ROUNDS: Round[] = [
         what: "The VLA listened to 210,000 nearby stars for a steady broad hum, and heard none.",
       },
       {
-        what: "A new test for a world’s radio leakage: it fades below a set pitch that swings with each orbit.",
+        what: "A new test for a world’s hum: its air blocks it below a set pitch, and that pitch swings with each orbit.",
       },
       {
         what: "A dark forest paper we cite was revised. It no longer says hiding is safest.",

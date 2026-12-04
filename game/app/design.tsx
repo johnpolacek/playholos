@@ -57,7 +57,7 @@ const LEADS: { name: string; art: Art }[] = [
   { name: "A world felt", art: { kind: "orbit", a: 1, e: 0 } },
   { name: "A stretched orbit", art: { kind: "orbit", a: 1.35, e: 0.45 } },
   { name: "A reply", art: { kind: "reply", windows: WINDOWS } },
-  { name: "A black hole", art: { kind: "dark", mass: 9.6, ly: 1584 } },
+  { name: "A black hole", art: { kind: "dark", mass: 10.2, ly: 657 } },
   { name: "A grey glow", art: { kind: "glow", ly: 30 } },
   { name: "A seed’s star", art: { kind: "seed", sight: "seas" } },
 ];

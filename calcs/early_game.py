@@ -152,7 +152,7 @@ def raise_the_pace(share=0.25 / 5, step=1.5, fab=3, factory=(3, 1 / 3), yard=(5,
     one, two, three = wall_year(fits), wall_year(fits, [fab]), wall_year(fits, [fab, 2 * fab])
     print(f'Chip fabs, {fab} Years a line. {fits} data centers fit under the grid. One line fills them by Year {one:.0f}, '
           f'a second line by Year {two:.0f}, a third by Year {three:.1f}.')
-    print(f'  Two lines make compute grow {step ** 2:.2f} times a Year. The chip stock grew 3.4 times a year in 2026.')
+    print(f'  Two lines make compute grow {step ** 2:.2f} times a Year. Power sets the ceiling, so more lines only reach it sooner.')
     for name, (own, cut), works in (('Factory-built works', factory, GROUND), ('Orbital yard', yard, ORBIT)):
         print(f'{name}, {own} Years, {cut:.0%} off whatever is not yet built. Both begun at Year 0:')
         for work, t in works:

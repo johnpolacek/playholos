@@ -1,9 +1,9 @@
 // Known places beyond our reach, at their real positions, for the map to name. 2026-10-29, concept: known landmarks
 // sit at their real places. Positions are ICRS, from SIMBAD (clusters, nebulae) and Gaia DR3 (the black holes'
 // companion stars). Distances: SIMBAD's cluster parallaxes, Baumgardt & Vasiliev 2021 for globular clusters, and
-// Gaia DR4's orbits for the black holes, 2026-12-03, where the discovery papers had 1,926 and 3,800 ly. Their masses
-// stay the papers'. Sources in HOLOS_RESEARCH.md, landmarks and Black holes. Gaia BH1 is a destination already
-// (lib/game/leads.ts), so it isn't named here.
+// Gaia DR4's orbits for the black holes, 2026-12-03, where the discovery papers had 1,560, 1,926 and 3,800 ly. Their
+// masses stay the papers', from orbit and velocities, the designer's pick 2026-12-03. Sources in HOLOS_RESEARCH.md, landmarks and Black holes. Gaia BH1 was a destination until
+// 2026-12-03, when Gaia BH21 took its place as the nearest (lib/game/leads.ts), and it is named here since.
 import { skyBasis } from "../../../src/coordinates.js";
 
 export interface Landmark {
@@ -54,6 +54,15 @@ export const LANDMARKS: Landmark[] = [
     dec: -5.388,
     ly: 1270,
     size: 12,
+  },
+  {
+    id: "bh1",
+    name: "Gaia BH1 · 1,584 light-years",
+    line: "The first black hole Gaia found, with a star like ours going round it every six months.",
+    ra: 262.171,
+    dec: -0.581,
+    ly: 1584,
+    size: 6,
   },
   {
     id: "bh3",

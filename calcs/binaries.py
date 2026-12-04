@@ -155,7 +155,7 @@ def zone_left(m_host, hz_in, hz_out, orbits):
 if __name__ == '__main__':
     sl = hosts.stars(); hosts.name_from_hyg(sl)
     found = close_orbits(sl)
-    rows = {r['id']: r for r in csv.DictReader((hosts.ROOT / 'data' / 'hosts-50ly.csv').open())}
+    rows = {r['id']: r for r in csv.DictReader(hosts.HOSTS.open())}
     print(f"Published orbits for {len(found)} census stars. Hosts among them:")
     for s in sorted(sl, key=lambda s: s['d_pc']):
         if s['id'] not in found or s['id'] not in rows: continue

@@ -1,20 +1,22 @@
 """Which stars within 50 ly could host a neighbor? For v2 open question 4. Run: python3 calcs/hosts.py
 
-Reads the census (.cache/gcns-100ly.csv, .cache/hygdata_v41.csv) and what calcs/fetch_hosts.py cached:
+Reads the census (.cache/gcns-100ly-dr4.csv, or .cache/gcns-100ly.csv for DR3, and .cache/hygdata_v41.csv) and what calcs/fetch_hosts.py cached:
 Gaia DR3 FLAME ages and luminosities, known planets from the NASA Exoplanet Archive, and red dwarf velocity surveys.
-Writes data/hosts-50ly.csv. Sources are in HOLOS_RESEARCH.md.
+Writes data/hosts-50ly-dr4.csv, or data/hosts-50ly.csv for DR3. Sources are in HOLOS_RESEARCH.md.
 """
 import csv, math, os, re, collections
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.cache'
-# Which census. dr3, the default, is the GCNS from Gaia EDR3: the catalog the game's worlds were drawn from, kept as it
-# was. dr4 is Gaia DR4, released 2026-12-02 and built by calcs/fetch_dr4.py and calcs/census_dr4.py. Each writes its
-# own file, so a game keeps the catalog it started with. Run: HOLOS_CATALOG=dr4 python3 calcs/hosts.py
-CATALOG = os.environ.get('HOLOS_CATALOG', 'dr3')
+# Which census. dr4, the default, is Gaia DR4, released 2026-12-02 and built by calcs/fetch_dr4.py and
+# calcs/census_dr4.py: the game's worlds are drawn from it since 2026-12-03. dr3 is the GCNS from Gaia EDR3, the
+# catalog the game began on, kept as it was. Each writes its own file. Run: python3 calcs/hosts.py, or
+# HOLOS_CATALOG=dr3 python3 calcs/hosts.py for the old list.
+CATALOG = os.environ.get('HOLOS_CATALOG', 'dr4')
 FILES = {'dr3': dict(census='gcns-100ly.csv', flame='gaia-flame-50ly.csv', out='hosts-50ly.csv'),
          'dr4': dict(census='gcns-100ly-dr4.csv', flame='dr4/flame-50ly.csv', out='hosts-50ly-dr4.csv')}[CATALOG]
+HOSTS = ROOT / 'data' / FILES['out']        # the host list of this catalog, as calcs/neighbors.py reads it
 LY_PC = 3.261563777
 PC_50LY = 50 / LY_PC
 LY = 9.4607e15

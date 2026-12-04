@@ -57,16 +57,16 @@ Gaia DR4 came out on December 2, 2026. Its census was fetched the next day from 
 - `dr4/nearest-stars-dynamics.csv.gz`, `dr4/bright-source-astrometry.csv`, `dr4/bh-two-body-orbit.csv`: three DR4 tables whole.
 - `dr4/exoplanet-candidates-50ly.csv` and `dr4/candidates-50ly/`: the 31 candidates within 50 ly and every orbit and mass row DR4 has for them.
 
-Build: `python3 calcs/fetch_dr4.py`, then `python3 calcs/census_dr4.py`, then `HOLOS_CATALOG=dr4 python3 calcs/hosts.py`, which writes `data/hosts-50ly-dr4.csv`. `python3 calcs/census_dr4.py systems` counts objects and bound systems in both releases.
+Build: `python3 calcs/fetch_dr4.py`, then `python3 calcs/census_dr4.py`, then `python3 calcs/hosts.py`, which writes `data/hosts-50ly-dr4.csv`. `HOLOS_CATALOG=dr3 python3 calcs/hosts.py` rebuilds the old list. `python3 calcs/census_dr4.py systems` counts objects and bound systems in both releases.
 
-**Versions.** The DR3 census, the GCNS, and `data/hosts-50ly.csv` stay exactly as they were, and the game’s pool of worlds is drawn from them. DR4 is a second version beside it. A game keeps the catalog it began with. The atlas’s 100 ly and 326 ly skies are not rebuilt yet.
+**Versions.** Since 2026-12-03 the game draws its worlds from DR4: `data/hosts-50ly-dr4.csv` is the list every calc reads unless `HOLOS_CATALOG=dr3` is set. The DR3 census, the GCNS, and `data/hosts-50ly.csv` stay exactly as they were, as a record. The move rewrote the shipped seeds in place, since only test games had been played on them. From here a rebuild that changes the list gets new seeds, so a game keeps the catalog it began with. The atlas’s 100 ly and 326 ly skies are not rebuilt yet.
 
 ### The migration checklist, as done
 
 - **Identities.** No join on a bare source ID. Each GCNS object is followed through `dr3_neighbourhood`, probable matches only, one to one. 357 matches the table missed are repaired by magnitude and position, most of them binaries whose motion DR4 lost, an issue ESA lists. A DR4 source with no GCNS match joins only under a strict test, and goes by its DR4 ID.
 - **Epochs.** DR4 positions move from J2017.5 back to J2016.0 along DR4’s motion, the GCNS’s epoch. HYG’s Hipparcos stars stay at J2000.0, as before.
 - **The Hipparcos supplement.** Rechecked against DR4’s bright-star table and its binary solutions. Alpha Centauri A has no DR4 source, Alpha Centauri B’s has a negative parallax, and Muphrid has no DR3 match to follow into DR4, so all three stay. DR4’s colours saturate brighter than about G 3, so there a star’s kind comes from its spectral type.
-- **Objects and systems.** Within 50 ly, 1,160 objects in 1,022 bound systems, where DR3 gave 1,157 in 1,020.
+- **Objects and systems.** Within 50 ly, 1,159 objects in 1,021 bound systems, where DR3 gave 1,157 in 1,020.
 - **Distinct records.** DR4’s planet and companion candidates are kept as candidates, in their own files, apart from confirmed planets, which still come from NASA’s archive. Nothing DR4 found is a world in the game.
 - **Versioned.** As above.
 

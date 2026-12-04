@@ -49,7 +49,7 @@ export async function known(req: Request) {
   const q = await askOf(req);
   const seed = Number(q.get("seed"));
   if (!inPool(seed)) return Response.json({ error: "No such game." }, { status: 404 });
-  // A game has no last Year, and word from far holes comes late: Gaia BH1's sentinel reports about Year 17,200.
+  // A game has no last Year, and word from far holes comes late: a sentinel to Gaia BH1, 1,584 ly, would report about Year 17,200.
   // Capped at 200 until 2026-10-26, which hid every report after it. At 25,000 until 2026-10-29: a peer's warm glow
   // reaches us near Year 29,000 in a typical game, and a game runs 100,000 Years or more.
   const year = Math.min(1_000_000, Math.max(0, Number(q.get("year")) || 0));
