@@ -19,14 +19,9 @@ export type Round = {
 
 export const WATCH: Watch[] = [
   {
-    when: "2026-12",
-    name: "Hera closes in",
-    settles: "Dimorphos from 13 km, then two small craft sent down to it in January.",
-  },
-  {
-    when: "2026-12",
-    name: "Rubin’s second preview",
-    settles: "The first deep sky data, where Planet Nine gets tested.",
+    when: "2027-01",
+    name: "Hera’s small craft land",
+    settles: "Two small craft go down to the rocks DART hit. Dimorphos’s weight follows.",
   },
   {
     when: "2027-01",
@@ -38,6 +33,11 @@ export const WATCH: Watch[] = [
     name: "Alpha Centauri A, rechecked",
     settles: "Whether the giant JWST glimpsed in our nearest twin’s warm zone is real.",
     rough: true,
+  },
+  {
+    when: "2027-01",
+    name: "Kairos flies again",
+    settles: "Whether Japan’s small rocket reaches orbit. OHISAMA waits on it.",
   },
   {
     when: "2027-02",
@@ -114,6 +114,12 @@ export const WATCH: Watch[] = [
     rough: true,
   },
   {
+    when: "2028-07",
+    name: "Rubin’s first data release",
+    settles: "A year of the deep sky, where Planet Nine gets tested.",
+    rough: true,
+  },
+  {
     when: "2029-03",
     name: "ELT first light",
     settles: "A 39 m mirror, and air read on worlds next door.",
@@ -126,6 +132,48 @@ export const WATCH: Watch[] = [
 ];
 
 export const ROUNDS: Round[] = [
+  {
+    date: "2027-01-01",
+    checked: 146,
+    changed: [
+      {
+        what: "A new draft names Gaia BH27 the nearest black hole, 421 light-years away, nearer than BH21.",
+        game: "Not reviewed yet, so BH21 stays the nearest we name until our designer picks.",
+      },
+      {
+        what: "A new draft reads DART’s push from its debris cloud and gets 2.1 times, not 3.6.",
+        game: "We keep 3.6 until Hera weighs Dimorphos this year.",
+      },
+      {
+        what: "Gaia’s new release gives two answers for how Andromeda moves, and they disagree. One puts a merger near 94%.",
+        game: "Andromeda’s card stays a coin flip for now.",
+      },
+      {
+        what: "A new paper says only one of the Dyson sphere candidates is still unexplained. Another still counts four.",
+      },
+      {
+        what: "Both new Gaia papers doubt the orbit Gaia listed at Beta Hydri. BL Ceti’s planet stays a weak candidate.",
+        game: "It fits our reading that Beta Hydri’s orbit is noise.",
+      },
+      {
+        what: "The true weights of five cold giants round red dwarfs are out. Gliese 649 b is three times its least weight.",
+        game: "Our map shows least weights, so it stays right.",
+      },
+      {
+        what: "Our catalog of neighbor galaxies has a new release.",
+        game: "Pinned to it. Our ten galaxies kept their numbers.",
+      },
+      {
+        what: "MeerKAT listened to 18 clusters of galaxies, and FAST to K2-18. Neither heard anything.",
+      },
+      {
+        what: "Roman sent its first images. Rubin’s second preview is out. Starship’s booster and ship were both caught.",
+      },
+      {
+        what: "Five papers we cited as drafts are now published.",
+      },
+    ],
+  },
   {
     date: "2026-12-03",
     checked: 34,

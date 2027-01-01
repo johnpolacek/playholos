@@ -1,6 +1,6 @@
 # Holos · Research
 
-Last updated: December 1, 2026.
+Last updated: January 1, 2027.
 
 Every source the game rests on, grouped by the question it answers. Each entry says what it found, why it matters to Holos, and where the design uses it. The rules are in [HOLOS_GAME_CONCEPT.md](HOLOS_GAME_CONCEPT.md). The atlas’s own data sources (ephemeris, star catalogs, galaxies) are in the [README’s scientific scope](README.md#scientific-scope) and the `data/*/README.md` files.
 
@@ -69,6 +69,7 @@ Every source the game rests on, grouped by the question it answers. Each entry s
   - Leakage from a planet’s surface fades below its air’s plasma frequency, about 5 to 40 MHz for warm rocky worlds, up to about 100 MHz at most. The cut-off swings 40 to 50% over each orbit, which nature would find hard to copy.
   - Matters: a test that tells a world’s hum from a star’s.
   - Used, 2026-12-03: in HOLOS_GAME_CONCEPT.md, under the Far-Side Array, as how it would tell a world’s hum is made. Not built, since no mind in the game hums.
+  - Published since, checked 2027-01-01: MNRAS 554(2), stag2244, online November 23, 2026, [doi 10.1093/mnras/stag2244](https://doi.org/10.1093/mnras/stag2244). Journal page read by the agent. The numbers above hold.
 - **Still not posted, 2026-12-01:** Saide, Garrett and Heeralall-Issur’s radar paper. **Still preprints:** Garrett’s Slysh haloes, Curtis et al.’s Ĝ V, Hephaistos III and IV, Garrett 2610.21645, and Wow! II, each by its arXiv page as the agent read it. No new JWST or ALMA look at the other Hephaistos candidates.
 - **Narrowband candidates and nulls, 2026** · Mixed. Checked 2026-11-07.
   - FAST’s K2-155 candidate at 1148.4 MHz is published in AJ, August 27, 2026. Its team judges it probably Earth interference. Read through press ([EarthSky](https://earthsky.org/space/alien-radio-signal-k2-155-d-fast-seti/)).
@@ -132,6 +133,7 @@ Every source the game rests on, grouped by the question it answers. Each entry s
   - From a search summary, not read: a revision in 2025 keeps that rule. It is a statement of principles, not law.
   - Checked 2026-11-07, from press only ([Gizmodo](https://gizmodo.com/scientists-just-updated-the-rules-for-what-happens-when-we-find-aliens-2000769422)): the IAA Board adopted the revised declaration in June 2026. It keeps the rule of no reply without international consultation, and now covers all technosignatures, not just radio. The full text at iaaspace.org is not read.
   - **[Garrett 2026, decoding a message with content](https://arxiv.org/abs/2610.21645)** · Preprint, submitted to Acta Astronautica. Abstract read. Companies with enough compute could decode a rich signal without disclosing it, which strains the declaration’s openness. Bears on what a message holds and the Will’s approval step.
+    - Published since, checked 2027-01-01: Acta Astronautica 252, 1126 to 1131, March 2027, [doi 10.1016/j.actaastro.2026.12.007](https://doi.org/10.1016/j.actaastro.2026.12.007). Crossref record only, the journal page refused.
   - Matters: Earth’s own standing rule is that no reply goes out unasked. In the game the Will is who is asked, which is v1’s approval step.
   - Used: v2 [What Earth hears](HOLOS_GAME_CONCEPT.md#what-earth-hears).
 - **Holding many stars at once, checked 2026-10-14.** For the question of how one deep-field receiver shares its watch among the sweep’s marked worlds.
@@ -667,6 +669,7 @@ Anchors for [the project audit](HOLOS_PROJECT_AUDIT.md).
   - Revised 2026-12-01: v2, November 12, 2026, abstract read on arXiv. Still no journal. It now also finds hydrogen cyanide at signal to noise 5.3, which likely means strong mixing of the air from below. Ammonia 14.4, water 11.3, and marginal phosphine 4.1, methane 3.8, acetylene 3.9, carbon dioxide 2.6. Ammonia and hydrogen cyanide are now seen on no colder exoplanet.
   - Matters: the most current data on the nearest imaged giant. Earth’s Year 0 lead must start from it.
   - Used: not yet. Bears on v2 open question 3.
+  - Published since, checked 2027-01-01: A&A 715, A479, online December 1, 2026, [doi 10.1051/0004-6361/202663190](https://doi.org/10.1051/0004-6361/202663190). Crossref record only, the journal page refused, so the published signal to noise is not checked against v2.
 - **[Beichman et al. 2025, Alpha Centauri A candidate](https://ui.adsabs.harvard.edu/abs/2025ApJ...989L..22B/abstract)** · Published, ApJL ([NASA release](https://science.nasa.gov/missions/webb/nasas-webb-finds-new-evidence-for-planet-around-closest-solar-twin/)).
   - Candidate S1: 3.5 mJy at 15.5 µm, 1.5″ from the star, contrast 5.5×10⁻⁵, unseen in two follow-ups. A giant-planet candidate, not a rocky world.
   - Matters: from Sol it is a real lead. v1 dropped it only because Veyra couldn’t see it.
@@ -708,6 +711,7 @@ Anchors for [the project audit](HOLOS_PROJECT_AUDIT.md).
 - **[Korn et al. 2026, Project Hephaistos III](https://arxiv.org/abs/2607.25701)** · Preprint. Abstract read 2026-11-07.
   - Ten objects. The stars look normal and the excess is still unexplained. They suggest JWST or ALMA.
   - Matters, both: the two that JWST checked were galaxies. The rest are open.
+  - Disputed 2027-01-01: a preprint, Rodriguez 2026, counts A, B and G as explained by background galaxies and C and D as having background sources beside them, and leaves only F viable. Ren et al.’s v2 still finds no sign of a background source at D, E, F and I. See Monthly recheck, 2027-01-01.
   - Used: v1 “Infrared follow-up is specific”.
 - **[Lim et al., August 2026, TRAPPIST-1 f](https://arxiv.org/abs/2608.17207)** · Published, AJ 172, 2026, [doi 10.3847/1538-3881/ae990a](https://doi.org/10.3847/1538-3881/ae990a). DOI from the v2 arXiv page, volume from a search summary.
   - JWST excludes hydrogen-helium atmospheres above about 20 mbar at 95% confidence in its cleaner visits.
@@ -787,6 +791,7 @@ What Sol’s own instruments have found nearby. For v2 open question 3.
   - JWST’s crossing spectrum rules out hydrogen-rich air, which leaves a water world. It favors heavier air, perhaps nitrogen, with modest confidence.
   - **[Cherubim et al. 2026](https://arxiv.org/abs/2607.14326)** · Published, Science, July 16, 2026. I read the abstract. Helium escaping LHS 1140 b, seen from Magellan in 2024 and not in 2025, so the escape varies. None at LHS 1140 c. The upper air is helium, short of hydrogen, with heavier gases held below. Claimed as the first sign of kept air on a rocky warm-zone world.
   - **[Bennett et al. 2026](https://arxiv.org/abs/2608.13473)** · Preprint, August 2026. Read through a search summary. No helium in four JWST NIRISS transits, 2023 to 2026. The best ground model is rejected at over 3 sigma in each. The ground detection may be spurious, though helium seen in under half of crossings can’t be ruled out.
+    - Published since, checked 2027-01-01: ApJL 1014, L13, December 22, 2026, [doi 10.3847/2041-8213/aecd7e](https://doi.org/10.3847/2041-8213/aecd7e). The journal abstract has the numbers above, read by the agent. arXiv still shows v1.
   - **[No persistent helium absorption, 2026](https://arxiv.org/pdf/2608.19120)** · Preprint, August 2026. Title only. A second analysis of the same four transits, with the star’s own helium varying between epochs.
   - **[Gressier, Cadieux, Doyon et al. 2026](https://arxiv.org/abs/2608.19120)** · Preprint, submitted to ApJL. Abstract read 2026-11-07. This is the paper above, now read past its title.
     - Published since, checked 2026-12-01: ApJL 1012, L37 (2026), [doi 10.3847/2041-8213/aebf65](https://doi.org/10.3847/2041-8213/aebf65), arXiv v2 of November 26 and its abstract read. Each visit disfavors the ground detection at 2.6 to 3.7 sigma, and together they disfavor a lasting signal at 4.5 sigma. If the ground signal is the planet’s, such loss happens in about 22% of crossings, +17 or −12. The star’s own helium line varies between epochs and may explain it.
@@ -970,6 +975,7 @@ What Sol’s own instruments have found nearby. For v2 open question 3.
 - **[Jankowski et al., August 2026](https://arxiv.org/abs/2608.13243)** · Preprint.
   - Orbital stability around 70 Ophiuchi and 36 Ophiuchi. Stable orbits to about 2.5 AU around 70 Oph A.
   - Used: v1 homeworld constraints.
+  - Published since, checked 2027-01-01: ApJ 1012, 272, November 30, 2026, [doi 10.3847/1538-4357/aeb49f](https://doi.org/10.3847/1538-4357/aeb49f). Crossref record only.
 - **Habitable-zone planets near Sol** · Mixed. Proxima b, GJ 1061 d, GJ 273 b, Teegarden b, TRAPPIST-1 e, LHS 1140 b, TOI-700 d, Ross 128 b and GJ 1002 b and c, each with what is and isn’t established.
   - Used: the atlas’s player-site overlay. Sources in [data/player-sites/README.md](data/player-sites/README.md).
 
@@ -2354,6 +2360,7 @@ The first screen, before Earth wakes, flies from Earth out to the Local Group an
   - The authors call it inconclusive. Andromeda’s proper motion error must fall to about 2 µas a year to settle it.
   - Matters: the main challenge to the coin flip. Evidence is split between Sawala et al. 2025 and this.
   - Used: not adopted. Picked 2026-11-07: the card keeps the coin flip, since the authors call their own result inconclusive. Recheck after Gaia DR4 tightens Andromeda’s motion.
+  - Rechecked 2027-01-01: Gaia DR4 gives two answers for Andromeda’s motion, which disagree. See Wu, Huang and Zhang 2026 and the Gaia Collaboration’s M31 paper, under Monthly recheck, 2027-01-01. The card keeps the coin flip until the owner picks.
 - **[Zhou, Zhang, Liao et al. 2026, Hubble expansion and the merger](https://arxiv.org/abs/2610.38490)** · Published, ApJ 1012, 247, [doi 10.3847/1538-4357/aebebe](https://doi.org/10.3847/1538-4357/aebebe). Abstract read by the agent, 2026-12-01.
   - Cosmic expansion barely matters if Andromeda’s sideways speed is low. Above 66.5 km/s it delays the merger and may change the outcome. No merger odds given.
   - Matters: neither reading of the card changes. Still waiting on Gaia DR4.
@@ -2573,6 +2580,7 @@ Sample prices.
     - Matters: still no plant committed. The first beams from orbit are watts to a kilowatt.
 - **[Cheng et al. 2023, DART’s push](https://arxiv.org/abs/2303.03464)** · Published, Nature 616, 457. Abstract read.
   - A 580 kg craft at 6.14 km/s cut Dimorphos’s orbit by 33 minutes. Debris thrown off gave 2.2 to 4.9 times the craft’s own push.
+  - Challenged 2027-01-01, not superseded: a preprint, Song et al. 2026, reads the push from the debris cloud instead and gets 2.13 ± 0.19, below this range. See Monthly recheck, 2027-01-01. Hera’s mass will decide.
   - Matters: kinetic impact works. A push of mm/s needs years of warning.
 - **Planetary defense, other sources** · Summaries only.
   - [NEO Surveyor](https://arxiv.org/pdf/2310.12918): a 50 cm infrared telescope at L1, launch about 2027. Two thirds of asteroids over 140 m in 5 years, about 90% in 10 to 12.
@@ -3582,31 +3590,135 @@ Gaia DR4 came out on December 2, 2026. Read 2026-12-03, one day old, from [ESA�
   - **Delta Pavonis, 19.92 ly.** No orbit and no candidate. Its pull is under 3 sigma. Its anomaly is 0 with steady motion and 0.024 to 0.027 ± 0.006 mas a year with a pull, 4 sigma. Laliotis et al. 2023’s astrometric pull is not found again as an orbit. The companion, if any, stays unseen.
   - **Beta Hydri, 24.40 ly.** DR4 lists a candidate, Gaia-ASOI-07705, as a likely low-mass companion. Its orbit has a period of 379 ± 6 days, held circular, a wobble of 1.15 ± 0.31 mas, a tilt of 35 ± 14°, and significance 3.7. It is in the paper’s strict sample, not its gold one. Its mass runs from 0.005 to 1.4 Suns.
     - Two readings. **A companion.** *Ours,* at 7.5 pc that wobble means about 9 Jupiters at 1.06 AU. **Or noise.** Its period sits within 4% of a year, where Gaia’s own yearly parallax swing and scanning can imitate an orbit. The star is G 2.7, where fits are poor, with a reduced chi-square of 626 before jitter. And *ours,* a 9-Jupiter companion at a 35° tilt would swing the star by about 140 m/s each year. Decades of velocities, by Endl, Zechmeister and others, show only a slow drift of a few m/s. This project reads it as likely noise. Settled 2026-12-03, the designer’s pick: noise. No lead is added.
+    - Confirmed 2027-01-01: both DR4 papers doubt it. The exoplanet catalogue says public HARPS velocities cast doubt on it. Kervella et al. list it with Tau Ceti and Delta Pavonis among one-year orbits that are likely spurious, from saturation. See Monthly recheck, 2027-01-01.
   - Earth’s leads in the game don’t change. Its distances, 4.24, 10.7, 11.9, 12.3, 19.7 ly and the rest, hold to the shown digit.
 
 - **Black holes in DR4, 2026-12-03** · Data, gaiadr4.bh_two_body_orbit, 126 candidates, 26 named. None lies within the game’s region.
   - Gaia BH1. DR4’s orbit puts it at 1,584 ± 9 ly, where El-Badry et al. 2023 had 1,560 from DR3, and 8.69 Suns, 8.49 to 8.89, where they had 9.62 ± 0.18 with velocities. Gaia BH2 at 4,140 ± 36 ly, from 3,800, and 8.89 Suns. Gaia BH3 at 1,955 ± 14 ly, from about 1,926, and 31.1 Suns, from 32.7 ± 0.8.
   - Two named candidates lie nearer than BH1, both at ESA’s highest confidence level. **Gaia-BH21**, 657 ± 15 ly, about 10.2 Suns on a 173-day orbit, whose visible star ESA notes is a white dwarf. **Gaia-BH26**, 979 ± 4 ly, about 8.1 Suns on a 1,984-day orbit. Neither has a paper or velocities of its own yet. Two unnamed ones nearer still, at 490 and 497 ly, ESA itself refutes, for a bad bootstrap.
   - Two readings for the game. **BH1 stays “the nearest black hole we know”**, since BH21 and BH26 are a day old and a near hole needs an orbit and spectra first, as HR 6819 taught. **Or BH21 becomes the nearest**, at 657 ly. Settled 2026-12-03, the designer’s pick: BH21 is the nearest we name, to change back if velocities refute it.
+  - Challenged 2027-01-01: a preprint, El-Badry, Rix and Burdge 2026, names Gaia BH27, at 129 pc, about 421 ly, the nearest known. And the DR4 black hole paper’s parallax for BH21, 5.019 mas, gives 650 ly, where the table’s uncorrected 4.961 gives 657. See Monthly recheck, 2027-01-01. The game is unchanged until the owner picks.
   - Distances used, since they are Gaia’s own measure. game/lib/game/leads.ts, BH21 at 657 ly, 10.2 Suns, with its white dwarf every 173 days. game/lib/game/landmarks.ts, BH1 at 1,584, BH3 at 1,960 and BH2 at 4,140. game/components/reach-scale.tsx, BH21. Masses, settled 2026-12-03, the designer’s pick: a paper’s mass, from the orbit and velocities, wherever one exists, so BH3 stays 32.7. DR4’s orbit alone only where none does, so BH21 is 10.2.
+
+## Monthly recheck, 2027-01-01
+
+Four agents searched results since 2026-12-03, each told to give a link and say how it was read. What the agents read is marked “by the agent”. What this session opened itself is marked “read here”.
+
+### Planets and stars near us
+
+- **[Gaia Collaboration, Sozzetti, Pinamonti et al. 2026, the DR4 exoplanet candidate catalogue](https://arxiv.org/abs/2612.15775)** · Preprint, December 9, 2026. Abstract read and full text searched by the agent.
+  - About 8,200 astrometric entries, about 3,600 under 13 Jupiters, and eight new confirmed planets, Gaia-7 b to Gaia-14 b. Whether any is within 50 ly was not checked. See To check.
+  - BL Ceti, GJ 65 A: a period of 1,312 ± 100 days and 0.09 ± 0.11 Jupiters, about 28 Earths. The paper calls it low significance, and unlike the GRAVITY candidate of 156 days. A triple fit by Babusiaux et al. finds no inner orbit. Still a weak candidate.
+  - Beta Hydri: 379 ± 6 days and 5.45 ± 0.19 Jupiters. The paper says public HARPS velocities, scattered under 10 m/s over about 1,400 days, cast doubt on it.
+  - Matters: it confirms the pick of 2026-12-03 that Beta Hydri’s orbit is noise.
+- **[Kervella et al. 2026, high-accuracy dynamics of the nearest stars](https://arxiv.org/abs/2612.03619)** · Accepted, A&A, in press. v2 of December 11, 2026. Abstract read and v1 and v2 compared by the agent.
+  - v2 drops two candidate orbits, L 788-34 and Wolf 489. So 18 single stars within 10 pc show a wobble like a planet’s, not 19.
+  - Beta Hydri, Tau Ceti, Delta Pavonis and two others are listed as one-year orbits that are likely spurious, from saturation. Proxima gets a tentative 5.8-year orbit, 5.2 ± 3.9 Earths.
+  - Matters: no new lead for Earth. The DR4 pick on Beta Hydri holds.
+- **[Xuan et al. 2026, cold Jupiters round red dwarfs](https://arxiv.org/abs/2611.31057)** · Preprint, November 23, 2026. Abstract read, masses from the paper’s table by the agent.
+  - True masses. Gliese 649 b 0.835 Jupiters, about 265 Earths, where the archive’s least mass is 82. Gliese 849 b 0.929 and c 0.947 Jupiters. GJ 9066 c, our Gliese 83.1 c, 0.404 Jupiters, or 0.296 if it orbits the other way. GJ 328 b is 67 ly away, past our edge.
+  - Matters: each is at or above the least mass the game shows as “at least”, so no text is wrong. game/data/planets-50ly.json keeps the archive’s values until the archive takes these.
+  - Closes the To check item of 2026-12-01.
+- **Gaia DR4 known issues** · [ESA’s page](https://www.cosmos.esa.int/web/gaia/dr4-known-issues), read by the agent on 2027-01-01.
+  - December 22: in nearest_stars_dynamics, the linear model’s Galactic positions and velocities are copies of the acceleration model’s, for all 359 stars. Our build used that table only for pulls and the motion anomaly, so nothing here moves.
+  - December 22: Gaia-BHOI-027 should be refuted, not uncertain. It is not one we use.
+  - December 21: the entry on about 3 million binaries that lost their parallax was updated. ESA gives no final update to DR4 yet.
+- **Terra Hunting Experiment** · [Royal Society, “Finding Earths”, January 25 and 26, 2027](https://royalsociety.org/science-events-and-lectures/2027/01/finding-earths/), read by the agent. HARPS3 is “close to first light”. The talk will give the repair’s path. No start date yet.
+- **Alpha Centauri A’s S1** · nothing published from JWST’s August 2026 look. AAS 249’s abstracts were not read directly.
+- **Roman’s first images** · December 7, 2026, seven images, full science from January 1, 2027 ([NASA](https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope), read by the agent). Its coronagraph blocked more than 99.9999% of Beta Carinae’s light in a test ([NASA](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/), search summary only). No planet image yet.
+- **Nothing new found** for new planets within 50 ly by velocity, TESS or JWST, for retractions, for Rocky Worlds, Gliese 12 b or TRAPPIST-1 e, for Epsilon Indi Ab, or for HWO beyond its budget, below.
+
+### Black holes and the Local Group
+
+- **[El-Badry, Rix and Burdge 2026, Gaia BH27](https://arxiv.org/abs/2612.05617)** · Preprint, submitted to OJAp. v1 December 3, v3 December 24, 2026, results unchanged. Abstract read here.
+  - A black hole of 8.9 ± 0.3 Suns at 129 pc, about 421 ly, on a 16.3-year orbit with a magnetic white dwarf of 1.1 Suns. The orbit comes from Gaia with 26 years of ground astrometry, and is checked by the white dwarf’s 21.7-minute pulse arriving early and late. No velocities.
+  - Matters: it is nearer than Gaia BH21, which the game names as the nearest. Two readings. **Keep BH21**, since BH27 is not yet reviewed. **Or name BH27**, as BH21 was named on a day-old orbit alone, and BH27 has a paper and a second check. Flagged for the owner. The game is unchanged.
+- **[Gaia Collaboration, Mazeh et al. 2026, dormant black holes in DR4](https://arxiv.org/abs/2612.04279)** · Preprint, December 2, 2026. Abstract read, table searched by the agent.
+  - BH21’s parallax is 5.019 ± 0.114 mas, about 650 ly. Our table, bh_two_body_orbit, gives 4.961, 657 ly. The gap is the table’s tentative_parallax_bias, −0.057 mas. *Ours,* the paper applies it and we did not. BH26 is 963 ly by the paper, 979 by the table. BH1, BH2 and BH3 would move the same way.
+  - Matters: a 1% change. Flagged for the owner, with BH27. The game keeps 657.
+  - No velocities for BH21 or BH26 yet. [An et al. 2026](https://arxiv.org/abs/2612.09953) and [Qi et al. 2026](https://arxiv.org/abs/2612.09854) recheck other DR4 candidates and do not name them. Abstracts read by the agent.
+- **[Wu, Huang and Zhang 2026, Andromeda and Triangulum in Gaia DR4](https://arxiv.org/abs/2612.10982)** · Preprint, December 7, 2026, v2 December 8, submitted to an AAS journal. Abstract read here.
+  - Andromeda moves (+36.57 ± 2.15, −24.93 ± 2.29) µas a year, a sideways speed of 19.4 ± 7.8 km/s. A merger within 10 billion years in 94.3% of runs, 88.6 to 98.1% over the 3 sigma range, median 5.1 billion years.
+- **[Gaia Collaboration, Jiménez-Arranz et al. 2026, from the Magellanic Clouds to M31 and M33](https://arxiv.org/abs/2612.04025)** · Preprint, December 2, 2026. Abstract read and full text searched by the agent.
+  - Andromeda moves about (19, −68) µas a year from its full sample. Its blue stars give (34, −25), its red (34, −56). The paper notes it differs from Wu et al. It gives no merger odds.
+  - Matters, both: Gaia DR4 was to settle Andromeda’s card. Its two readings disagree. Wu et al.’s motion supports a merger. The Gaia team’s faster sideways motion would lower the odds, though no one has run it. Flagged for the owner. The card keeps the coin flip.
+- **[Local Volume Database v1.1.3](https://github.com/apace7/local_volume_database/releases/tag/v1.1.3)** · Data, released December 2, 2026. Records and release file read here.
+  - 89 new systems. Of our ten, two records changed. The SMC’s distance is now Graczyk et al. 2014’s, which our Graczyk et al. 2020 override still replaces. WLM has a new proper motion, which we don’t use.
+  - Used: pinned to v1.1.3. data/galaxies.json is unchanged but for its source links.
+- **HYG** · the GitHub repository is archived. HYG now lives at [Codeberg](https://codeberg.org/astronexus/hyg), which holds v4.4, last changed July 12, 2026, page read by the agent. We use v4.1. See To check.
+
+### Listening
+
+- **Nulls, December 2026** · Preprints, abstracts read by the agent. No confirmed signal, and no new narrowband candidate.
+  - [MeerKAT’s BLUSE on 18 galaxy clusters, arXiv 2612.01554](https://arxiv.org/abs/2612.01554): no steady transmitter above about 5 × 10²⁸ W in fewer than about 2 in 10¹² stars.
+  - [FAST toward K2-18, arXiv 2612.05154](https://arxiv.org/abs/2612.05154), accepted to AJ: nothing.
+  - [Shimabukuro, arXiv 2612.34355](https://arxiv.org/abs/2612.34355), Breakthrough Listen’s 882 Green Bank targets again: under 2.67% host a steady transmitter, at 95%.
+  - Matters: the quiet sky holds. The about page’s line stands.
+- **[Rodriguez 2026, a radio source near Dyson sphere candidate D](https://arxiv.org/abs/2612.25796)** · Preprint, December 16, 2026. Abstract read by the agent.
+  - A, B and G were already explained by background galaxies. C and D have background sources beside them, and now a radio galaxy sits near D. Only F remains viable.
+  - [Ren et al.’s v2](https://arxiv.org/abs/2607.03619), November 30, still finds no sign of a background source at D, E, F and I, by archival checks. Listing read by the agent.
+  - Two readings. The design says two candidates were galaxies and the rest unexplained. By Rodriguez, all but one are likely explained. Flagged for the owner. The design is unchanged.
+- **[Marcy 2026, silence within 100 light years](https://arxiv.org/abs/2612.12114)** · Preprint, December 7, 2026. Abstract read by the agent. Nearby minds could see Earth’s life. A beacon of tens of MW aimed at us would have been found, and his optical spectra of hundreds of thousands of stars show no lasers. So talking minds within 100 ly are unlikely.
+  - Matters: it fits our premise. Our neighbors do not aim at Earth before Year 0.
+- **[Haqq-Misra 2026, standards of evidence for life claims](https://arxiv.org/abs/2612.31440)** · Preprint, December 18, 2026. Abstract read by the agent. 11 claims since 1906, none with nature ruled out.
+- **Saide, Garrett and Heeralall-Issur’s radar paper** · still not posted, by an arXiv author search by the agent.
+
+### Engineering, defense and compute
+
+- **[Song et al. 2026, DART’s push from its debris](https://arxiv.org/abs/2611.17649)** · Preprint, November 13, 2026, v2 November 16. Abstract read here.
+  - They rebuild the debris cloud in 3D from its changing shape and brightness. The push factor is 2.13 ± 0.19 for Dimorphos, 2.04 ± 0.19 for the pair. Dimorphos’s density is about 1,435 kg/m³, found without assuming its mass.
+  - A [2026 Science Advances paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965290) gives a push of 2.0 ± 0.3 on the pair’s path round the Sun, a different measure, and a density of 1,540 ± 220 kg/m³. Search summary only.
+  - Matters: the game uses 3.6, Cheng et al. 2023’s middle, in game/lib/game/rocks.ts, plan.ts and sites.ts. *Ours,* a density near 1,400 to 1,500 sits low in Cheng et al.’s range, toward its 2.2. Two readings. **Keep 3.6** until Hera weighs Dimorphos in 2027. **Or use about 2.1**, which would make the Rock Deflector weaker. Flagged for the owner. The game is unchanged.
+- **Hera** · [ESA, December 17, 2026](https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion), read by the agent. Hera flies 13 to 25 km from the pair, with a December 13 image at about 1.7 m a pixel. Juventas and Milani go down during January. No mass or push factor yet.
+- **Rubin’s Data Preview 2** · out December 15, 2026, read by the agent at [dp2.lsst.io](https://dp2.lsst.io/index.html) and [Rubin’s forum](https://www.rubin.community/t/2026-12-15-rsp-data-lsst-cloud-dp2-now-live/13139). No Planet Nine result.
+- **HWO’s budget** · a stopgap passed December 9 to 11 funds the government at current levels to March 19, 2027 ([KPBS](https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown), read by the agent). Nothing specific to HWO. *The agent’s inference,* it runs at $150M.
+- **Starship** · Flight 16 on December 21, 2026. The first V3 booster and Ship 43 were both caught, the ship after about 22 hours in orbit. Orbital refilling is still “early 2027”. The first Florida flight is no earlier than January 27, 2027, by FAA papers, unconfirmed. Read by the agent from press.
+- **OHISAMA** · may have slipped to Japan’s fiscal 2027, from a December 16 article read by the agent and a METI paper seen in a search summary. No JAXA source. Kairos flight 4 is set for January 22, 2027.
+- **Planetary defense** · no rock rated above 0 on the Torino scale, by JPL’s Sentry, queried by the agent on 2027-01-01. NEO Surveyor and RAMSES hold.
+- **Fusion** · Realta’s mirror passed 2 keV, December 11, page read by the agent. ITER has 7 of 9 modules in, about 6 months ahead, page read by the agent. Zap’s 2.4 GPa, search summary. Nothing new for NIF, SPARC, Helion or Wendelstein.
+- **Epoch AI** · December insights, read by the agent: small open models match the frontier about 11.2 months later, and Nvidia’s AI chips used 6 to 9% of the world’s EUV capacity in 2026. No new chip stock or efficiency figure. The 27.6 million H100-equivalents and 2.6 times a year hold.
+- **3I/ATLAS** · [Bolin and Delbo, arXiv 2612.48202](https://arxiv.org/abs/2612.48202), abstract read by the agent. JWST’s heat gives a nucleus about 2.2 km across. No fourth interstellar object.
+- **Nothing new found** for Cowboy Space’s Reason-1, PLATO, LuSEE-Night, SPARC, Helion’s plant, Tianwen-3, the ELT, or glass storage.
+
+### Drafts we cited, rechecked
+
+The agent fetched every arXiv page we cite as a draft, 73 in all, and searched Crossref for each by title. No arXiv id has a version newer than November 26, 2026.
+
+- **Published in December, marked in place:** Bennett et al. on LHS 1140 b, ApJL 1014, L13. Garrett’s “Beyond the Beacon”, Acta Astronautica 252. Garrett’s ionospheric cut-off, MNRAS 554, stag2244. Kravtchenko et al. on Epsilon Indi Ab, A&A 715, A479. Jankowski et al. on 70 Ophiuchi, ApJ 1012, 272.
+- **Published earlier, which this log had missed.** Crossref records read by the agent. None changes a number we use.
+  - [Li et al. 2026, 70 Oph AB](https://doi.org/10.3847/1538-4357/ae9f52), ApJ 1009, 199, with an arXiv v2 of August 31 not logged.
+  - [Garrett 2026, BRaTs](https://doi.org/10.1093/mnras/stag991), MNRAS 549, stag991, already logged as such above.
+  - [Feinberg et al. 2026, HWO’s concept and technology](https://doi.org/10.1117/1.JATIS.12.4.041031), JATIS 12(4), 041031.
+  - [Wang et al., USTC’s memory-assisted interferometer](https://doi.org/10.1103/qpzn-h7p9), PRL 136, 240801.
+  - [Marshall et al. 2025, 133 disks](https://doi.org/10.1093/mnras/staf2221), MNRAS 545, staf2221.
+  - [Thoss and Loeb 2025](https://doi.org/10.1103/g3wh-hg4x), Physical Review D 112, 083050, not the PRL its arXiv comment names.
+  - [Meynardie et al. 2025, Ross 458 c](https://doi.org/10.3847/1538-4357/ae0ad0), ApJ 994, 237.
+  - [Benford 2019, looking for lurkers](https://doi.org/10.3847/1538-3881/ab3e35), AJ 158, 150.
+  - [Chaussidon et al.](https://doi.org/10.1088/1475-7516/2025/06/029), JCAP 2025(06), 029.
+  - [Trachenko et al. 2025](https://doi.org/10.1088/1361-648X/adbc39), J. Phys.: Condensed Matter 37, 165401.
+  - [Palle et al., ANDES](https://doi.org/10.1007/s10686-025-10000-4), Experimental Astronomy 59, 29.
+  - [Ho, Erdil and Besiroglu 2023](https://doi.org/10.1109/ICRC60800.2023.10386559), IEEE ICRC 2023.
+  - [Siraj and Loeb](https://doi.org/10.1016/j.asr.2022.03.001), Advances in Space Research 69, 3891, 2022.
+  - [Hein, Matheson and Fries](https://doi.org/10.1016/j.actaastro.2019.05.009), Acta Astronautica 168, 104, 2020.
+- **Wording only:** the UNIONS paper, arXiv 2611.34775, is now accepted by ApJ, no journal reference.
+- **Still drafts:** the rest, among them Hu et al., Croft’s VLASS search, Garrett’s Slysh haloes, Curtis et al.’s Ĝ V, Hephaistos III and IV, Turyshev 2602.04198, Matthews et al. and Wow! II.
 
 ## Watch list
 
-Results the design is waiting on, in date order. Check each when its date comes. Rewritten 2026-12-01 from that day’s sweep. Resolved since 2026-11-07: Hera’s first close images, which show the crater but no mass. Rubin’s Prompt Products Database, out November 30. Biomemory’s first DNA storage, launched October 15. SPHEREx’s all-sky map in 102 colours, out November 12.
+Results the design is waiting on, in date order. Check each when its date comes. Rewritten 2027-01-01 from that day’s sweep. Resolved since 2026-12-01: Gaia DR4, out December 2 and used December 3. Rubin’s DP2, out December 15, with no Planet Nine result. Roman’s first images, out December 7. The HWO stopgap of December 11, replaced by one to March 19, 2027. See Monthly recheck, 2027-01-01.
 
-- **[Gaia DR4](https://www.cosmos.esa.int/web/gaia/dr4)** · December 2, 2026, 12:00 CET. 66 months of data, epoch astrometry, more than 60 papers, the first large set of planets found by astrometry, and about 30 black hole pairs predicted. Rebuild the census after release and validation, per v1’s migration notes, and recheck the host list, the leads, the FLAME ages, Delta Pavonis and Beta Hydri. It may tighten Andromeda’s proper motion, which decides Andromeda’s card. Prepare with [Yahalomi et al. 2026, “Preparing for the Gaia DR4 Epochalypse”](https://arxiv.org/abs/2611.06915), read 2026-11-07.
-  - Arrived 2026-12-02. Read and used 2026-12-03, see Gaia DR4, December 2026. The game moved to it the same day. Still to do: the atlas’s sky, a fresh fetch of the red dwarf surveys when CDS is back, ESA’s final update, and the DR4 papers.
-- **The HWO budget** · a stopgap ends December 11, 2026, and another into early 2027 is likely. The Senate gives $300M, the House $150M.
-- **Rubin’s DP2 images** · December 15, 2026. Prompt images January to March 2027. **DR1** July to November 2028. Tests Planet 9 and the Kuiper Belt’s tilt.
-- **Hera’s closer look** · about 13 km from the pair in December 2026. Juventas and Milani go down in January 2027. Dimorphos’s mass and the final DART push factor follow in early to mid 2027, with close operations through June 2027. Replaces 3.6, range 2.2 to 4.9.
-- **Cowboy Space’s Reason-1 power beaming** · late 2026. A kilowatt-class laser launched October 1, 2026. No result as of 2026-12-01.
-- **Gaia-BH21’s velocities** · any time, likely within months, a guess. The game names it the nearest black hole since 2026-12-03. If velocities refute it, Gaia BH1 returns as the lead, in game/lib/game/leads.ts and reach-scale.tsx.
+- **Gaia DR4’s loose ends** · any time. ESA’s final update, the DR4 papers marked for 2027, and the Athens DR4 conference. Still to do here: the atlas’s sky, and a fresh fetch of the red dwarf surveys when CDS is back.
+- **Hera’s small craft** · Juventas and Milani go down during January 2027. Dimorphos’s mass and the final DART push factor follow in early to mid 2027, with close operations through June 2027. Replaces 3.6, range 2.2 to 4.9, or confirms Song et al.’s 2.1.
+- **Kairos flight 4** · January 22, 2027. Space One’s rocket must reach orbit before OHISAMA can fly.
 - **The Terra Hunting Experiment’s start** · January 25 and 26, 2027, a Royal Society talk on the HARPS3 repair. Its cryostat exploded at first light in June 2026.
-- **JWST programme 12628, Alpha Centauri A’s S1** · any time. Observed August 11 and 12, 2026. Not published as of 2026-12-01. Check the winter AAS meeting, January 2027. Adopt the result for candidate S1.
-- **Roman’s first images** · early 2027. Its coronagraph’s first planet images through 2027. Watch for Epsilon Eridani b, which needs 2 × 10⁻⁹, best seen early 2027 to early 2028.
-- **Starship’s propellant transfer demo** · early 2027, per a NASA chart at IAC.
+- **Starship’s first Florida flight** · no earlier than January 27, 2027, by FAA papers. Its propellant transfer demo · early 2027, per a NASA chart at IAC.
+- **Gaia BH21’s and BH27’s velocities** · any time, a guess. BH27, about 421 ly, is a preprint. BH21, about 650 to 657 ly, is the nearest the game names. If velocities refute BH21, Gaia BH1 returns, in game/lib/game/leads.ts and reach-scale.tsx.
+- **JWST programme 12628, Alpha Centauri A’s S1** · any time. Observed August 11 and 12, 2026. Not published as of 2027-01-01. Adopt the result for candidate S1.
+- **Cowboy Space’s Reason-1 power beaming** · any time. Launched October 1, 2026. No result as of 2027-01-01.
+- **Roman’s coronagraph on planets** · 2027. Watch for Epsilon Eridani b, which needs 2 × 10⁻⁹, best seen early 2027 to early 2028.
+- **The HWO budget** · the stopgap ends March 19, 2027. The Senate gives $300M, the House $150M.
 - **PLATO launch** · March 2027 by DLR, April by ESA’s page.
-- **JAXA’s OHISAMA** · fiscal 2026, which ends March 2027. The first beam of power from orbit to the ground at about 1 kW. Waits on Space One’s Kairos reaching orbit.
+- **JAXA’s OHISAMA** · fiscal 2026, which ends March 2027, or fiscal 2027 by a December 2026 report. The first beam of power from orbit to the ground at about 1 kW.
 - **Artemis III**, the docking test with both landers · May to September 2027. Artemis IV’s landing, 2028.
 - **LuSEE-Night** · no earlier than 2027, on Blue Ghost Mission 2. The first radio telescope on the far side.
 - **SPARC’s first plasma**, then Q over 1 · 2027.
@@ -3617,30 +3729,42 @@ Results the design is waiting on, in date order. Check each when its date comes.
 - **SPHEREx’s second release** · late 2027. Its planet-host and star catalogs · about March 2028.
 - **NASA’s Mars sample strategy** · the team reports in winter 2027 to 2028.
 - **Helion’s Orion, power for Microsoft** · 2028 or 2029 by source.
-- **Tianwen-3 launch** · 2028, carrying China’s Mars sample return. Samples back on Earth in 2031. A test of past life on Mars, by another route than NASA’s.
+- **Tianwen-3 launch** · 2028, carrying China’s Mars sample return. Samples back on Earth in 2031.
 - **RAMSES launch** · April 2028. **Apophis’s flyby**, April 13, 2029, with OSIRIS-APEX after.
 - **IPCC AR7 Working Group I** · proposed for April or May 2028, timeline not agreed, search summary.
+- **Rubin’s DR1** · July to November 2028. Tests Planet 9 and the Kuiper Belt’s tilt.
 - **ELT first light** · March 2029.
 - **Each year:** the IEA’s energy and AI figures each April, the WMO decadal update each May, the Energy Institute’s Statistical Review each June.
 - **No date yet:**
-  - **Saide, Garrett and Heeralall-Issur, “Modelling Earth’s Radio Leakage: Detectability of Civilian and Military Radar Systems”** · in preparation, still not posted 2026-12-01. Its observing times set v2’s odds of Earth being heard.
-  - **Epsilon Indi Ab’s air** · Matthews et al. accepted in ApJL, Kravtchenko et al. still a preprint, now v2. Feed Earth’s leads (v2 open question 3).
-  - **TRAPPIST-1 e’s 15-transit JWST programme**, and **Gliese 12 b**, the last Rocky Worlds target. LTT 1445 A b is in: bare rock.
-  - **The Hephaistos candidates’ follow-up** with JWST or ALMA: A, B, D, I and the rest.
+  - **Andromeda’s motion, a third DR4 reading** that settles Wu et al. against the Gaia team’s. Then Andromeda’s card.
+  - **Saide, Garrett and Heeralall-Issur, “Modelling Earth’s Radio Leakage: Detectability of Civilian and Military Radar Systems”** · in preparation, still not posted 2027-01-01. Its observing times set v2’s odds of Earth being heard.
+  - **Epsilon Indi Ab’s air** · Kravtchenko et al. now in A&A, Matthews et al. accepted in ApJL. Feed Earth’s leads (v2 open question 3).
+  - **TRAPPIST-1 e’s 15-transit JWST programme**, and **Gliese 12 b**, the last Rocky Worlds target.
+  - **The Hephaistos candidates’ follow-up** with JWST or ALMA, above all F, the one Rodriguez leaves viable.
   - **The ATA anti-solar point re-observations** of 10 coordinates.
-  - **The next Local Volume Database release**, after v1.1.2. Diff our ten galaxies.
+  - **The next Local Volume Database release**, after v1.1.3. Diff our ten galaxies.
   - **China’s Hongmeng** far-side array.
   - **NIF’s 20% energy upgrade**, aiming at 30 MJ.
   - **Vaire’s first commercial reversible chips** · “later this decade”, no firm date found.
   - **Curtis et al.’s Ĝ V** · journal version, under review at ApJ.
-  - **Journal versions** of Garrett’s Slysh haloes (arXiv 2608.31153, under review at MNRAS), Garrett’s ionospheric cut-off (arXiv 2611.26025, accepted by MNRAS), Croft’s VLASS search (arXiv 2611.31943), Hu et al. (arXiv 2601.14630), Turyshev 2602.04198, Kravtchenko et al., Bennett et al., Wow! II, and the IAA declaration’s full text.
+  - **Journal versions** of Garrett’s Slysh haloes (arXiv 2608.31153), Croft’s VLASS search (arXiv 2611.31943), Hu et al. (arXiv 2601.14630), Turyshev 2602.04198, Song et al. (arXiv 2611.17649), El-Badry et al. (arXiv 2612.05617), Wu et al. (arXiv 2612.10982), the DR4 papers, Wow! II, and the IAA declaration’s full text.
 
 ## To check
 
+Added 2027-01-01, from that day’s sweep:
+
+- **For the owner: Gaia BH27.** Name it the nearest black hole, or keep BH21 until BH27 is reviewed. And whether to apply DR4’s parallax bias, which puts BH21 at 650 ly, not 657, with BH1, BH2, BH3 and BH26 moving the same way.
+- **For the owner: DART’s push.** Keep 3.6 until Hera weighs Dimorphos, or take Song et al.’s 2.1 now.
+- **For the owner: Andromeda’s card.** Gaia DR4’s two readings disagree. Keep the coin flip, or take Wu et al.’s 94%.
+- **For the owner: the Hephaistos candidates.** The design says the rest are unexplained. Rodriguez says only F is left.
+- **Gaia-7 b to Gaia-14 b.** Check whether any of DR4’s new confirmed planets lies within 50 ly, in arXiv 2612.15775.
+- **HYG v4.4.** We use v4.1, from the archived GitHub copy. Diff v4.4 on Codeberg against the atlas’s stars and the names in calcs/hosts.py.
+- **Xuan et al.’s true masses.** Revisit game/data/planets-50ly.json when the NASA archive takes them.
+
 Added 2026-12-01, from that day’s sweep:
 
-- **Xuan et al.’s true masses.** Read arXiv 2611.31057 and check GJ 328, GJ 649, GJ 849 and GJ 9066 against game/data/planets-50ly.json, whose masses are the archive’s minimums.
-- **Andromeda’s card.** Still pending from 2026-11-07. Gaia DR4 comes out tomorrow and may settle it.
+- Closed 2027-01-01: **Xuan et al.’s true masses.** Read, see Monthly recheck, 2027-01-01. Each is at or above the least mass the game shows.
+- **Andromeda’s card.** Still pending from 2026-11-07. Gaia DR4 did not settle it, see above.
 
 - Closed 2026-12-03: Gliese 48 b in the sim. The archive was fetched again for the DR4 rebuild, and the planet is out of game/data/sim-hosts.json. Seed 3 now draws a world at Gliese 48. The refetch’s only other change is HD 219134’s planets, see Gliese 48 b retracted.
 - Closed 2026-11-11: the seven dates of Earth’s past an old mind may show. Six held, and the last world-wide freeze moved from 650 to 635 million years ago. See A settled Galaxy.

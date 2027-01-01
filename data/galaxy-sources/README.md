@@ -1,12 +1,12 @@
 # Adopted galaxy observations
 
-Retrieved November 7, 2026. v1.1.2 left every pinned row and value unchanged from v1.1.1, adding star formation histories and notes. These files pin the inputs so builds and regeneration work offline.
+Retrieved January 1, 2027. v1.1.3 changed two of the ten pinned records. The SMC’s distance moved from Cioni (2000) to Graczyk et al. (2014), 18.965 ± 0.054 mag, which our own Graczyk et al. (2020) override still replaces. WLM got a new proper motion from Warfield et al. (2026), which nothing here uses. Every value the atlas and game draw is unchanged. v1.1.2 had left every pinned row and value unchanged from v1.1.1. These files pin the inputs so builds and regeneration work offline.
 
 ## Local Volume Database
 
-[Andrew B. Pace, Local Volume Database v1.1.2](https://github.com/apace7/local_volume_database/releases/tag/v1.1.2), released November 4, 2026, CC0. See the [database paper](https://arxiv.org/abs/2411.07424) and [field documentation](https://local-volume-database.readthedocs.io/en/latest/usage.html).
+[Andrew B. Pace, Local Volume Database v1.1.3](https://github.com/apace7/local_volume_database/releases/tag/v1.1.3), released December 2, 2026, CC0. See the [database paper](https://arxiv.org/abs/2411.07424) and [field documentation](https://local-volume-database.readthedocs.io/en/latest/usage.html).
 
-`lvdb-v1.1.2-subset.csv` retains selected rows and measurement/reference columns of the release's `comb_all.csv`. The ten YAML files are unmodified per-object records from `https://raw.githubusercontent.com/apace7/local_volume_database/v1.1.2/data_input/{key}.yaml`. They preserve comments and provenance absent from the combined table.
+`lvdb-v1.1.3-subset.csv` retains selected rows and measurement/reference columns of the release's `comb_all.csv`. The ten YAML files are unmodified per-object records from `https://raw.githubusercontent.com/apace7/local_volume_database/v1.1.3/data_input/{key}.yaml`. They preserve comments and provenance absent from the combined table.
 
 Coordinates are ICRS/J2000 RA and declination in degrees. `rhalf` is the projected half-light **semi-major axis**, in arcminutes. Ellipticity is `1 − b/a`; position angle is measured north through east. Missing values are not zero. Different tracer populations can have different centers, especially in the Magellanic Clouds.
 
@@ -15,7 +15,7 @@ The generator computes distance in kpc as `10^((μ − 10)/5)` and transforms bo
 Two direct-distance overrides retain published statistical and systematic terms:
 
 - LMC: **49.59 ± 0.09 (stat) ± 0.54 (sys) kpc**, [Pietrzyński et al. (2019)](https://arxiv.org/abs/1903.08096).
-- SMC: **62.44 ± 0.47 (stat) ± 0.81 (sys) kpc**, [Graczyk et al. (2020)](https://arxiv.org/abs/2010.08754), replacing LVDB's older Cioni (2000) distance.
+- SMC: **62.44 ± 0.47 (stat) ± 0.81 (sys) kpc**, [Graczyk et al. (2020)](https://arxiv.org/abs/2010.08754), replacing LVDB's Graczyk et al. (2014) distance, which v1.1.3 adopted in place of Cioni (2000).
 
 Errors are combined in quadrature for display, with both originals preserved. This is an adopted compilation, not a guarantee that every estimate is the latest or uniquely preferred measurement.
 
